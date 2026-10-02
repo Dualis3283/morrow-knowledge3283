@@ -29,6 +29,10 @@ This registry points to authoritative or high-value source locations. It does no
   Six metrics / 20-workflow baseline definition.  
   [private workspace reference removed]
 
+- **Morrow Context Bridge & Relevance Engine**  
+  Operational contextual-retrieval project and pilot record.  
+  [private workspace reference removed]
+
 ### Project pages
 - **David Walsh Website**  
   [private workspace reference removed]
@@ -59,5 +63,7 @@ This registry points to authoritative or high-value source locations. It does no
 
 - Live external readback can supersede stale “current” prose in older notes.
 - Historical source records remain valuable even when their next action is obsolete.
+- Retrieval does not confer current authority: check freshness, scope, supersession and material differences before applying prior context.
+- Personal-preference records should carry a recorded/last-confirmed date when their current validity matters.
 - Private/sensitive source material should be referenced from controlled systems, not copied here.
 - Dynamic external state must be rechecked at execution time.
