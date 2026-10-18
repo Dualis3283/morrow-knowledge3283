@@ -7,47 +7,47 @@ This registry points to authoritative or high-value source locations. It does no
 ### Notion
 - **Morrow — Project Pipeline database**  
   Canonical operational task/status tracker.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Morrow Knowledge Model**  
   Living operating rules / cross-chat lessons.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Morrow Working State**  
   Long-running operational checkpoint; contains historical layers as well as current notes.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Morrow Knowledge Repository**  
   Repository planning and public-safety boundary.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Project Morrow historical baseline**  
   H0 / Transition / M0 checkpoint.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Project Morrow measurement foundation**  
   Six metrics / 20-workflow baseline definition.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Morrow Context Bridge & Relevance Engine**  
   Operational contextual-retrieval project and pilot record.  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 ### Project pages
 - **David Walsh Website**  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Deck Planner Companion App**  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Deck Evolution Planner**  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Magic Quick-Reference Guide**  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 - **Compleated Loyalty final archive**  
-  [private workspace reference removed]
+  Private Notion record — find by the heading above in the authenticated workspace
 
 ## External verified systems
 
@@ -67,7 +67,7 @@ This registry points to authoritative or high-value source locations. It does no
 - Historical source records remain valuable even when their next action is obsolete.
 - Retrieval does not confer current authority: check freshness, scope, supersession and material differences before applying prior context.
 - Personal-preference records should carry a recorded/last-confirmed date when their current validity matters.
-- Private/sensitive source material should be referenced from controlled systems, not copied here.
+- Private/sensitive source material stays in access-controlled systems. Public references identify the source by approved title only, not its private URL, page ID, email address or attachment path.
 - Dynamic external state must be rechecked at execution time.
 
 ### Phase 6 analysis sources (2026-10-12)
@@ -81,4 +81,4 @@ This registry points to authoritative or high-value source locations. It does no
 - Dated site production baseline: ad8da03385379ba99e2d896808100a13a4512554 (main and production matched; QA, smoke, promotion, Cloudflare staging/production checks passed). Older deployment SHAs are dated historical evidence, not present authority.
 - Public-safe Morrow checkpoint: 07-ARCHIVE/WEBSITE_LAYOUT_PHOTO_CHECKPOINT_2026-10-12.md.
 - Source-specific report remains private under Dualis3283/david-walsh-site, docs/PHOTO_LAYOUT_REMEDIATION_2026-10-12.md. Do not copy private site source or the user's photos to this public knowledge repository.
-- Project-specific Notion record: [private workspace reference removed] .
+- Project-specific Notion record: Private Notion record — find by the heading above in the authenticated workspace .
