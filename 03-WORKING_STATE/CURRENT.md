@@ -1,5 +1,9 @@
 # Current Working State
 
+## Public readiness and external-model pilot — 30 November 2026
+
+See the [public readiness checkpoint](PUBLIC_READINESS_2026-11-30.md) for the scoped repository audit, PR dispositions and qualitative Claude pilot. The 19 October entries below retain their original scope; newer project-specific records may supersede them. Core remains unratified and no controlled cross-model result is established. Cloudflare blocker: [issue #40](https://github.com/Dualis3283/morrow-knowledge3283/issues/40).
+
 ## Cloudflare global adoption integration — 19 October 2026
 
 **Source implementation:** [PR #6](https://github.com/Dualis3283/morrow-knowledge3283/pull/6) added a stateless, public-safe Publisher and read-only experimental JSON-RPC/MCP adapter. GitHub Worker security/endpoint tests **15/15 passed** with repository privacy and safety CI. **Not a live release:** Cloudflare connections rejected authenticated reads (HTTP 400); no deployment, domain publication, model inference or independent MCP client conformance test occurred. The existing unrelated Workers Builds failure remains open. See [candidate handoff](../cloudflare/morrow-public/README.md), [Task Register TASK-007–010](TASK_REGISTER.md).

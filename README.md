@@ -1,24 +1,20 @@
 # Morrow Knowledge
 
-This repository is the public-safe, versioned knowledge layer for **Project Morrow**.
+**Morrow helps understanding compound without allowing history to become a cage.**
 
-Morrow is designed to preserve continuity across conversations, projects, decisions, research, creative work, systems, and external tools so useful work compounds rather than repeatedly starting from zero.
+Morrow is an evidence-led framework for reasoning, knowledge continuity, verification and human–AI collaboration. It helps transform observations into understanding, decisions and verifiable action across models, platforms and tools.
 
-> **Context is key.**
+This repository contains the public-safe, versioned methodology, reference implementations and evidence for Project Morrow. Development is active; universal compatibility is an engineering aim and worldwide adoption an aspiration, not an established result.
 
-## Strategic priority — 14 October 2026 (P0)
+## Start here
 
-**Owner-approved primary mission:** develop Morrow as an open, model-independent, interoperable and independently verifiable methodology suitable for potential worldwide AI adoption. Existing initiatives are **secondary/supporting**, not cancelled. **Universal compatibility** is an engineering aim; **universal adoption** is an aspiration, not an established result.
+- [Core v1 candidate specification (unratified draft)](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/00-CORE/MORROW_CORE_V1_DRAFT.md)
+- [Candidate conformance cases](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/05-RESEARCH/CORE_V1_CONFORMANCE_CASES.md)
+- [RFC 0001 review](https://github.com/Dualis3283/morrow-knowledge3283/pull/1)
+- [Current Working State](03-WORKING_STATE/CURRENT.md) and [30 November public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md)
+- [Contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md)
 
-**Current status:** Core v1 draft and a portable Bridge v0.1 prototype are saved on [draft PR #1](https://github.com/Dualis3283/morrow-knowledge3283/pull/1), **not on `main` and not ratified**. The original 14 synthetic Bridge tests passed. On **19 October 2026**, the draft-branch CI passed **24/24 synthetic tests** and a separate staged destination digest/schema readback; this verifies only local test integrity, **not** AI-model understanding or external synchronisation. The Core remains a draft pending ratification. **Next:** [Morrow Core Phase 3 handoff](03-WORKING_STATE/MORROW_CORE_PHASE3_HANDOFF_2026-10-14.md) for controlled cross-model testing and methodology review. Preserve privacy/release gates; the distinct legacy Phase 6 workflow sample remains 19/20 and unfrozen.
-
-Canonical public-safe decision: [14 October strategic checkpoint](00-CORE/STRATEGIC_DIRECTION_2026-10-14.md).
-
-## Global adoption Cloudflare candidate — 19 October 2026
-
-The [Morrow public Worker candidate](cloudflare/morrow-public/README.md) implements a **public-safe read-only Publisher and experimental model-integration endpoint**. Source code merged via [PR #6](https://github.com/Dualis3283/morrow-knowledge3283/pull/6) at [commit 1431b6d](https://github.com/Dualis3283/morrow-knowledge3283/commit/1431b6d42e9e9f5cca9738082cf7d407091a4a55). GitHub tests passed **15/15**, together with privacy and repository safety checks. Its Worker is **not deployed**: Cloudflare account read/authentication returned HTTP 400, and its deployment configuration has no public hostname or route. No Core v1 release, live MCP conformance, private data export, AI inference, analytics collection or automated outreach was performed.
-
-Next: repair Cloudflare connection using the normal account authorisation flow (never paste secrets into public files); select a protected staging target; deploy only after environment review; independently test the live endpoints and obtain release approval. Verify, Observer and Outreach remain separate planned services, not completed deployments.
+**Verification boundary:** Core v1 and Bridge remain draft; the October record reports 24/24 synthetic Bridge tests and staged readback, not live model conformance. The public Cloudflare Worker is a source candidate, not an established live release; follow [issue #40](https://github.com/Dualis3283/morrow-knowledge3283/issues/40). Existing initiatives support the owner-approved [strategic direction](00-CORE/STRATEGIC_DIRECTION_2026-10-14.md).
 
 ## Canonical structure
 
@@ -51,6 +47,8 @@ MORROW
     ├── HISTORICAL_BASELINE.md
     └── SUPERSEDED_AND_DUPLICATES.md
 ```
+
+The numbered directories above are the canonical knowledge structure. `apps/`, `cloudflare/`, and `scripts/` contain supporting implementations and tooling; `.github/` contains repository automation. Compleated Loyalty is an intentional project name.
 
 ## Status language
 
@@ -85,7 +83,7 @@ This repository is public. Sensitive personal history, private files, unpublishe
 
 See [Current Working State](03-WORKING_STATE/CURRENT.md) and [Task Register](03-WORKING_STATE/TASK_REGISTER.md).
 
-Latest public-safe operational audit checkpoint: **19 October 2026**; prior detailed consolidation: 2 October 2026. See [pipeline audit](05-RESEARCH/MORROW_PIPELINE_AUDIT_2026-10-19.md).
+The [30 November 2026 public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md) records the current scoped review. The detailed pipeline audit of **19 October 2026** and consolidation of 2 October 2026 are historical snapshots. See [pipeline audit](05-RESEARCH/MORROW_PIPELINE_AUDIT_2026-10-19.md).
 
 
 ### Ask Morrow staging
@@ -98,6 +96,6 @@ Latest public-safe operational audit checkpoint: **19 October 2026**; prior deta
 
 ## Magic: The Gathering Deck Lab
 
-[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. [Download the APK](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
+[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
 
 It uses Scryfall card data and a bounded, seeded scripted opponent; complex effects and Commander rules require manual handling. See [instructions and validation](apps/deck-lab/README.md) before interpreting results.
