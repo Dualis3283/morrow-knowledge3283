@@ -27,6 +27,7 @@ Purpose: turn a correction into a procedure that can be checked on the next rele
 - Test the original failing example. If a new automated check was added, demonstrate that it fails on the old behaviour and passes on the correction.
 - Compare neighbouring pages that share changed styles or scripts.
 - Record what could not be checked; do not convert a missing check into a pass.
+- For public or widened-access releases, record a [contextual exposure assessment](CONTEXTUAL_EXPOSURE_ASSESSMENT.md) bound to the candidate revision and destination; unresolved material exposure blocks promotion.
 - Use staging and the established promotion gate. Preserve a recoverable source baseline.
 
 ## After release

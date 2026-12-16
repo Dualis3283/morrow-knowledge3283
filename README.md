@@ -79,6 +79,8 @@ The repository is curated rather than being a transcript dump.
 
 This repository is public. Sensitive personal history, private files, unpublished source material, credentials, private identifiers, and protected source content do **not** belong here. Public-safe summaries may point back to private authoritative records in Notion or other controlled storage when continuity requires it.
 
+The [Contextual Exposure Assessment candidate](00-CORE/CONTEXTUAL_EXPOSURE_ASSESSMENT.md) supplements the publication privacy standard with review of combined information exposure.
+
 ## Current checkpoint
 
 See [Current Working State](03-WORKING_STATE/CURRENT.md) and [Task Register](03-WORKING_STATE/TASK_REGISTER.md).
