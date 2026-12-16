@@ -73,6 +73,10 @@ If information is outside the public corpus or classification is uncertain, publ
 - Apply a human semantic review for contextual identifiers, indirect re-identification, work-sensitive details and unapproved testimonial material. Scanning alone cannot certify legal compliance.
 - Confirm access permissions at the source (including Notion, Drive, links and attachments); removing a link from GitHub does not revoke third-party access.
 
+## Contextual exposure assessment
+
+Use the [CEA framework](CONTEXTUAL_EXPOSURE_ASSESSMENT.md) to review combined exposure, identity linkage, persistence, secondary use and control before approving public material. This supplements rather than replaces the required static scan and semantic review. Keep populated assessments in restricted storage.
+
 ## Asset hygiene
 
 - Public raster assets should not retain unnecessary EXIF/XMP/Photoshop/comment metadata.
