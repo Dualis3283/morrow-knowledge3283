@@ -8,7 +8,7 @@
 
 `identified → source audited → adapter implemented → deterministic tests → opponent/browser tests → CI verified → merged → live readback → device verified`.
 
-A feature remains at its last observed gate; no status can be advanced based on a plan or source commit alone. Keep the website, Android and scripted opponent results distinguishable. Source documents and test fixtures must remain free of private employer data or personally identifiable information.
+A feature remains at its last observed gate; no status can be advanced based on a plan or source commit alone. Keep the website, Android and scripted opponent results distinguishable. Source documents and test fixtures must remain free of private employer or customer data or personally identifiable information.
 
 ## Implementation register
 
