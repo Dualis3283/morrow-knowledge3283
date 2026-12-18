@@ -1,8 +1,14 @@
 # Website and Apps
 
-## Editorial reduction released — 13 October 2026
+## 18 December 2026 · Editorial review
 
-Latest verified website source: `eed455ad2c4057c93118a746dab0b9ef8593ca4b`, [PR #10](https://github.com/Dualis3283/david-walsh-site/pull/10), Cloudflare production `652d2833-c246-4f33-8333-485391000aa1`.
+[Website PR 85](https://github.com/Dualis3283/david-walsh-site/pull/85) records the first-person introductions, project connections, and professional examples. Check the PR and production workflow for release status. The website source repository is private. [Public website](https://david-walsh.pages.dev/).
+
+Follow the [voice guidance](../00-CORE/LANGUAGE_AND_VOICE.md). Retain the published memoir excerpt, listening links, artwork, offline processing, and test coverage. Verify narrow and wide layouts after copy changes. Ascension references a missing album.json in the reviewed main snapshot. Confirm track identity and working preview sources before restoring audio.
+
+## Historical editorial reduction released — 13 October 2026
+
+Verified source at that checkpoint: `eed455ad2c4057c93118a746dab0b9ef8593ca4b`, [PR #10](https://github.com/Dualis3283/david-walsh-site/pull/10), Cloudflare production `652d2833-c246-4f33-8333-485391000aa1`.
 
 Reduced repeated homepage introductions, consolidated About's archive into one optional disclosure, focused Ascension on listening, shortened Morrow continuity framing and moved exports to the end of the history. Professional indicators/equalizer and source limitations remain; Compleated Loyalty and Deck Planner framing is shorter. Orphaned styles were removed. Original poetry, memoir and six-stage history data are unchanged.
 
