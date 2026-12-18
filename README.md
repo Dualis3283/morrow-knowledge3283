@@ -6,6 +6,12 @@ Morrow is an evidence-led framework for reasoning, knowledge continuity, verific
 
 This repository contains the public-safe, versioned methodology, reference implementations and evidence for Project Morrow. Development is active; universal compatibility is an engineering aim and worldwide adoption an aspiration, not an established result.
 
+## Why keep the reasoning?
+
+Imagine reopening a project six months later. You can see what changed, but why did you choose that approach? Which alternatives failed, and would you make the same choice today?
+
+Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LANGUAGE_AND_VOICE.md), or [Mythos candidate](00-CORE/MORROW_MYTHOS.md). The [website record](01-PROJECTS/WEBSITE_AND_APPS.md) connects these ideas to the work.
+
 ## Start here
 
 - [Core v1 candidate specification (unratified draft)](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/00-CORE/MORROW_CORE_V1_DRAFT.md)
@@ -22,6 +28,8 @@ This repository contains the public-safe, versioned methodology, reference imple
 MORROW
 ├── 00-CORE
 │   ├── MORROW_ETHOS.md
+│   ├── LANGUAGE_AND_VOICE.md
+│   ├── MORROW_MYTHOS.md
 │   ├── OPERATING_MODEL.md
 │   ├── CONSISTENCY_PROTOCOL.md
 │   ├── RELATIONAL_CONTEXT_RULESET.md
@@ -81,11 +89,11 @@ This repository is public. Sensitive personal history, private files, unpublishe
 
 The [Contextual Exposure Assessment candidate](00-CORE/CONTEXTUAL_EXPOSURE_ASSESSMENT.md) supplements the publication privacy standard with review of combined information exposure.
 
-## Current checkpoint
+## Checkpoints and ongoing work
 
 See [Current Working State](03-WORKING_STATE/CURRENT.md) and [Task Register](03-WORKING_STATE/TASK_REGISTER.md).
 
-The [30 November 2026 public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md) records the current scoped review. The detailed pipeline audit of **19 October 2026** and consolidation of 2 October 2026 are historical snapshots. See [pipeline audit](05-RESEARCH/MORROW_PIPELINE_AUDIT_2026-10-19.md).
+The [30 November 2026 public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md) records the scope reviewed on that date. The detailed pipeline audit of **19 October 2026** and consolidation of 2 October 2026 are historical snapshots. See [pipeline audit](05-RESEARCH/MORROW_PIPELINE_AUDIT_2026-10-19.md).
 
 
 ### Ask Morrow staging
