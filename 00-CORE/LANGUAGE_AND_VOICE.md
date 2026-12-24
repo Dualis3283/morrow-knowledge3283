@@ -27,3 +27,22 @@ For example, a request log may show when a call failed. To find out whether the 
 Read the introduction aloud. Can the reader tell why this mattered and what changed? Check that a link explains a real connection, that uncertainty survived the edit, and that someone unfamiliar with the project can still use it. Review combined exposure under the [publication guidance](PUBLICATION_PRIVACY.md).
 
 The [Mythos candidate](MORROW_MYTHOS.md) offers optional questions about relationships, possible outcomes, and identity. The public website gives alternatives a separate step within interpretation. The seven-stage operating loop remains unchanged.
+
+## What will someone do after reading this?
+
+Suppose a player has just imported a deck. If the screen says “Saved”, they may close the tab. What happened when the browser tried to write the list? Could the player get it back?
+
+Start with what the person can still do. If a write fails, preserve their work where possible, explain what they could lose, and offer a way to retry. Check the last message they will see. A later success message can undo an accurate warning.
+
+- David describes his experience. Morrow explains its judgement. Software reports the outcome it observed.
+- Keep the result separate from the sentence. A change to the wording should never change the warning style, retry action, or permission to continue.
+- Distinguish missing evidence from evidence of absence. Tell people which item needs checking and what the check covers.
+- Test success, partial results, failure, and recovery. Ask someone what they think happened and what they would do next.
+
+## When a decision is paused
+
+“We chose a direction. The figures we used no longer agree. Keep the design and pause assembly until the count is reconciled and the owner asks us to continue.”
+
+Keep the last achieved stage. In the candidate checkpoint checker, an optional `hold` records `action`, `reason`, `release_evidence`, and `resume_authority` as non-empty descriptions. Omit sensitive details from public records. Record the release decision in a new checkpoint before removing the hold from current work. The checker reports a hold and cannot grant permission or prevent execution elsewhere.
+
+Record when evidence was observed. If a later stage was documented earlier, check for delayed reporting before correcting a date. Preserve the event date separately in the source record.

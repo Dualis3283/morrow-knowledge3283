@@ -38,6 +38,23 @@ def verified():
     return record
 
 class MorrowCheckpointGateTests(unittest.TestCase):
+    def test_hold_preserves_progress(self):
+        record = verified()
+        record["hold"] = dict(action="release", reason="scope changed",
+                              release_evidence="updated list", resume_authority="owner")
+        self.assertEqual(gate.validate_checkpoint(record), [])
+        self.assertIn("on hold", gate.checkpoint_notices(record)[0])
+        record["hold"]["reason"] = " "
+        self.assertTrue(gate.validate_checkpoint(record))
+
+    def test_backfill_is_a_warning_only(self):
+        record = example()
+        record["lifecycle_events"][1]["observed_at"] = "2026-10-19T10:00:00+01:00"
+        self.assertEqual(gate.validate_checkpoint(record), [])
+        self.assertEqual(len(gate.checkpoint_notices(record)), 1)
+        record["lifecycle_events"][1]["observed_at"] = "2026-10-19T11:00:00+01:00"
+        self.assertEqual(gate.checkpoint_notices(record), [])
+
     def test_synthetic_progress_is_structurally_valid(self):
         self.assertEqual(gate.validate_checkpoint(example()), [])
 
