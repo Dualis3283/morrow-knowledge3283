@@ -36,10 +36,10 @@ Consolidated from the Morrow Notion pipeline on **1 October 2026**. This is a pu
 
 | Project | Canonical state | Notes |
 |---|---|---|
-| Compleated Loyalty | **Redesign complete** | Digital Print Master v2 approved; physical proof remains the next production gate. |
-| Final conversation archive — 30 Sep | **Canonical completed archive** | Best current closure record for redesign, tokens/emblems, print master, website evolution. |
+| Compleated Loyalty | **Design closed** | [23 December handoff](COMPLEATED_LOYALTY.md). Physical quality unverified. |
+| Final conversation archive — 30 Sep | **Historical archive** | Retain the September redesign, token, emblem, and website history. The December handoff governs follow-up. |
 | Chained Horizon checkpoint — 29 Sep | **Historical checkpoint** | Retained for chronology; not current task authority. |
-| Redesign complete — 30 Sep | **Duplicate completion marker** | Superseded by canonical final archive for resume purposes. |
+| Redesign complete — 30 Sep | **Duplicate completion marker** | See the current project handoff before resuming. |
 | Print-production archive — 30 Sep | **Historical archive** | Useful evidence; its old “build fresh Jace token” next action is superseded because Jace token was later approved. |
 | MTG Deck Development | **Active** | Collection-first Commander development. |
 | MTG Collection Knowledge Base | **Planning / in progress** | Turn collection findings into durable validated card/deck knowledge. |
