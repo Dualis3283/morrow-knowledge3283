@@ -14,6 +14,7 @@ Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LA
 
 ## Start here
 
+- [Decision and checkpoint guide](02-KNOWLEDGE/DECISION_GUIDE.md) for choosing a direction, testing recovery, and handling corrections.
 - [Core v1 candidate specification (unratified draft)](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/00-CORE/MORROW_CORE_V1_DRAFT.md)
 - [Candidate conformance cases](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/05-RESEARCH/CORE_V1_CONFORMANCE_CASES.md)
 - [RFC 0001 review](https://github.com/Dualis3283/morrow-knowledge3283/pull/1)
