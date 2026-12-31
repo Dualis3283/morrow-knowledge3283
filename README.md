@@ -1,5 +1,7 @@
 # Morrow Knowledge
 
+Morrow is an evidence-led framework for reasoning, knowledge continuity, verification and human–AI collaboration.
+
 Let’s say we spent the last six months building a deck. We’ve gone through the collection, tried different combinations, played a few games, and taken cards out that we were convinced would work.
 
 Now I give you the deck list.
