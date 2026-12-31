@@ -58,6 +58,28 @@ def _events(value, stages, selected, name):
             failures.append(f"{name}: stage {index + 1} lacks dated observation")
     return failures
 
+def checkpoint_notices(record):
+    """Observation order can reflect delayed reporting. Flag it without rewriting history."""
+    if not isinstance(record, dict):
+        return []
+    notices = []
+    for group in ("lifecycle_events", "persistence_events"):
+        events = record.get(group)
+        if not isinstance(events, list):
+            continue
+        previous = None
+        for index, event in enumerate(events, 1):
+            stamp = event.get("observed_at") if isinstance(event, dict) else None
+            if valid_time(stamp):
+                observed = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+                if previous and observed < previous:
+                    notices.append(f"{group} entry {index} was observed earlier. Check for delayed reporting or an incorrect date.")
+                previous = observed
+    if "hold" in record:
+        notices.append("Work is on hold. Passing these checks does not authorise a restart.")
+    return notices
+
+
 def validate_checkpoint(record):
     """Syntax + evidence-presence lint; a self-declared receipt is not trusted proof."""
     if not isinstance(record, dict):
@@ -67,6 +89,12 @@ def validate_checkpoint(record):
         issues.append("checkpoint: unsupported candidate schema version")
     if not isinstance(record.get("record_id"), str) or not record["record_id"].strip():
         issues.append("checkpoint: missing record ID")
+    if "hold" in record:
+        hold = record["hold"]
+        for field in ("action", "reason", "release_evidence", "resume_authority"):
+            value = hold.get(field) if isinstance(hold, dict) else None
+            if not isinstance(value, str) or not value.strip():
+                issues.append(f"checkpoint: hold requires {field}")
     state = record.get("lifecycle_state")
     if state not in LIFECYCLE:
         issues.append("checkpoint: invalid lifecycle state")
@@ -103,7 +131,7 @@ def validate_checkpoint(record):
             issues.append("checkpoint: user confirmation evidence missing")
     return issues
 
-def validate_repo(root):
+def validate_repo(root, notices=None):
     root = Path(root)
     issues = []
     for folder in REQUIRED_DIRECTORIES:
@@ -137,13 +165,18 @@ def validate_repo(root):
         except (OSError, ValueError, UnicodeDecodeError):
             issues.append(f"{relative}: malformed checkpoint JSON")
             continue
+        if notices is not None:
+            notices.extend(f"{relative}: {note}" for note in checkpoint_notices(record))
         for issue in validate_checkpoint(record):
             issues.append(f"{relative}: {issue}")
     return issues, len(paths)
 
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else ".").resolve()
-    issues, count = validate_repo(root)
+    notices = []
+    issues, count = validate_repo(root, notices)
+    for note in notices:
+        print(f"::warning::{note}")
     for message in issues:
         print(f"::error::{message}")
     print(f"Canonical structure and state definitions: {'PASS' if not issues else 'FAIL'}")

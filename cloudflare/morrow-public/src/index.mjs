@@ -54,7 +54,7 @@ function home(){let html=[
 "<meta name='viewport' content='width=device-width,initial-scale=1'>",
 "<title>Morrow — Public Candidate</title>",
 "<style>body{margin:0;background:#16130f;color:#eee6d8;font:1.05rem/1.6 system-ui}main{max-width:750px;margin:7vh auto;padding:2rem}h1{color:#d6b77c;font:3rem Georgia,serif}a{color:#eacb95}</style></head>",
-"<body><main><h1>Morrow</h1><p>Context, evidence, interpretation and verified action.</p>",
+"<body><main><h1>Morrow</h1><p>You’ve kept the answer. Would you still make the same decision today?</p><p>Explore how Morrow records the evidence and what might change the answer.</p>",
 "<p><strong>Candidate integration; Morrow Core v1 is NOT ratified.</strong></p>",
 "<p><a href='/api/v0/framework'>Framework overview</a> · <a href='/api/v0/documents'>Public sources</a> · ",
 "<a href='/api/v0/synthetic-cases'>Synthetic test cases</a></p>",

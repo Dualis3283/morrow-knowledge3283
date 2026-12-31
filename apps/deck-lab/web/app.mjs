@@ -39,12 +39,14 @@ function toast(message) {
   $('toast').hidden = false;
   toastTimer = setTimeout(() => { $('toast').hidden = true; }, 6500);
 }
-function persist(showMessage = false) {
+function persist(showMessage = false, reportFailure = true) {
   try {
     localStorage.setItem(STORE, JSON.stringify({version: 1, decks: decks.filter(d => !d.sample), game: game || savedGame, names: currentDeckNames, config: readConfig(), report}));
     if (showMessage) toast('Your table is saved on this device.');
+    return true;
   } catch {
-    toast('Device storage is full or unavailable. Your table still works for this session.');
+    if (reportFailure) toast('Device storage is full or unavailable. Your table still works for this session.');
+    return false;
   }
 }
 function restore() {
@@ -1013,10 +1015,19 @@ function saveImportedDeck() {
   }
   const entries = importResult.entries.filter(e => e.card);
   if (!entries.length) return;
-  const deck = {id: `deck-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`, name: importResult.inputName, text: importResult.inputText, entries, importErrors: importResult.errors || [], importDiagnostics: importResult.diagnostics || [], importStats: importResult.stats || {}, sample: false};
-  decks.push(deck); deckOptions(); renderDeckLibrary();
-  $('player-deck').value = deck.id; $('test-deck').value = deck.id;
-  persist();
+  // Reuse the in-memory deck after a failed storage write.
+  const deck = decks.find(d => d.id === importResult.pendingId) || {id: `deck-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`, name: importResult.inputName, text: importResult.inputText, entries, importErrors: importResult.errors || [], importDiagnostics: importResult.diagnostics || [], importStats: importResult.stats || {}, sample: false};
+  if (!decks.includes(deck)) decks.push(deck);
+  deckOptions();
+  renderDeckLibrary();
+  $('player-deck').value = deck.id;
+  $('test-deck').value = deck.id;
+  if (!persist(false, false)) {
+    importResult.pendingId = deck.id;
+    setText('import-status', 'You can play this deck in this tab. Your browser couldn’t save it. Copy the list before closing the tab.');
+    setText('save-deck-button', 'Retry saving this deck');
+    return;
+  }
   setText('import-status', `${deck.name} is saved and selected as your deck.`);
   $('save-deck-button').hidden = true;
   importResult = null;
