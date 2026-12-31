@@ -12,6 +12,14 @@ That might be the entire answer. If they ask how often it happened, go back to t
 
 Use the seven stages for substantial work. Let the question decide how much of that work needs explaining.
 
+## When is the work finished?
+
+If we’ve already sent a design to print, why would the next person picking it up be asked to prepare the original proof?
+
+Keep the decision, the evidence, and what we learned. Retire the earlier instruction wherever it still appears as active. We can close the design and still have no idea how the print turned out.
+
+Record what would justify reopening the work. A damaged print might call for a replacement. A layout fault might call for an edit. Find out which happened before changing the design.
+
 ## Continuity hierarchy
 
 When records disagree, prefer:

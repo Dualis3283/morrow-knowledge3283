@@ -17,7 +17,7 @@ The branch belongs to the open, unmerged [PR #10, “Add reproducible MTG simula
 
 Both scripts were rerun from temporary copies without changing the reference source. Both exited successfully. Their SHA-256 values matched the manifest. The regenerated duel JSON equaled the archived JSON: Karn 56, Ovika 43, unresolved 1; mean finish round 8.92. This verifies reproducibility of that model, **not** correctness against comprehensive Magic rules or competitive win probability. The current inspection did not have archived goldfish CSVs against which to establish byte-for-byte equivalence.
 
-Exact dated deck inputs were extracted from the original `DECK` and `KD` definitions into [`examples/ovika-2026-11-01.txt`](../examples/ovika-2026-11-01.txt) and [`examples/karn-2026-11-01.txt`](../examples/karn-2026-11-01.txt). Each has 99 main cards plus its explicitly separate commander. The fixtures preserve the source snapshot rather than asserting the lists are current, Scryfall-validated or fully supported by the new app. They are intended for import/manual testing, not as default automated samples.
+Exact dated deck inputs were extracted from the original `DECK` and `KD` definitions into [`examples/ovika-2026-11-01.txt`](../web/examples/ovika-2026-11-01.txt) and [`examples/karn-2026-11-01.txt`](../web/examples/karn-2026-11-01.txt). Each has 99 main cards plus its explicitly separate commander. The fixtures preserve the source snapshot rather than asserting the lists are current, Scryfall-validated or fully supported by the new app. They are intended for import/manual testing, not as default automated samples.
 
 ### Porting boundaries
 

@@ -21,11 +21,13 @@ Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LA
 ## Start here
 
 - [Decision and checkpoint guide](02-KNOWLEDGE/DECISION_GUIDE.md) for choosing a direction, testing recovery, and handling corrections.
-- [Core v1 candidate specification (unratified draft)](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/00-CORE/MORROW_CORE_V1_DRAFT.md)
-- [Candidate conformance cases](https://github.com/Dualis3283/morrow-knowledge3283/blob/proposal/morrow-core-v1-spec/05-RESEARCH/CORE_V1_CONFORMANCE_CASES.md)
-- [RFC 0001 review](https://github.com/Dualis3283/morrow-knowledge3283/pull/1)
+- [Core v1 candidate specification (unratified draft)](00-CORE/MORROW_CORE_V1_DRAFT.md)
+- [Candidate conformance cases](05-RESEARCH/CORE_V1_CONFORMANCE_CASES.md)
+- [Original RFC 0001 (closed)](https://github.com/Dualis3283/morrow-knowledge3283/pull/1)
 - [Current Working State](03-WORKING_STATE/CURRENT.md) and [30 November public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md)
 - [Contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md)
+
+- [How we plan to compare models](05-RESEARCH/CORE_MATCHED_EVALUATION_PROTOCOL_V0_2.md) and [what we still need to decide](03-WORKING_STATE/TASK_REGISTER.md)
 
 ## What have we actually tested?
 
@@ -110,11 +112,10 @@ The [30 November 2026 public readiness checkpoint](03-WORKING_STATE/PUBLIC_READI
 
 ### Ask Morrow
 
-- [What we tried in staging](01-PROJECTS/ASK_MORROW_PHASE1C_STATUS.md) covers the prototype and the evaluation still to do.
-- [Workers AI results](01-PROJECTS/ASK_MORROW_WORKERS_AI_CHECKPOINT.md) cover the free provider, costs, response checks, and what remains to be tested across the system and interface.
+Check the [current staging record](03-WORKING_STATE/CURRENT.md#application-follow-up) before resuming the earlier experiments.
 
 ## Magic: The Gathering Deck Lab
 
-[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
+[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. The published downloads are version 0.1.2. Android source is at 0.1.17. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
 
 Deck Lab uses Scryfall card data. The opponent follows a limited script, and you can use the same seed to repeat a test. You’ll need to handle complex effects and Commander rules manually. Read [how the tests work](apps/deck-lab/README.md) before drawing conclusions from a game.

@@ -1,3 +1,5 @@
+> Historical checkpoint. Follow [the current register](TASK_REGISTER.md) for outstanding work.
+
 # Public readiness and external-model pilot — 30 November 2026
 
 **Classification:** public-safe checkpoint and proposed remediation; not Core ratification or independent certification.

@@ -6,14 +6,14 @@ on:
       - '05-RESEARCH/WORKFLOW_LOG.md'
       - '05-RESEARCH/workflow_ledger_audit.py'
       - '05-RESEARCH/test_workflow_ledger_audit.py'
-      - '03-WORKING_STATE/TASK_REGISTER.md'
+      - '05-RESEARCH/ledger_baseline.json'
       - '.github/workflows/knowledge-audit.yml'
   pull_request:
     paths:
       - '05-RESEARCH/WORKFLOW_LOG.md'
       - '05-RESEARCH/workflow_ledger_audit.py'
       - '05-RESEARCH/test_workflow_ledger_audit.py'
-      - '03-WORKING_STATE/TASK_REGISTER.md'
+      - '05-RESEARCH/ledger_baseline.json'
       - '.github/workflows/knowledge-audit.yml'
   workflow_dispatch:
 permissions:
@@ -25,5 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Read-only reproducible ledger audit
         run: python3 05-RESEARCH/workflow_ledger_audit.py --json
+      # Main already runs these tests in verify-layer. Keep standalone runs elsewhere.
       - name: Ledger consistency tests
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.base_ref != 'main')
         run: python3 -m unittest discover -s 05-RESEARCH -p 'test_workflow_ledger_audit.py'

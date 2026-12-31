@@ -1,3 +1,5 @@
+> Historical implementation record. Use the [current staging record](../03-WORKING_STATE/CURRENT.md#application-follow-up) before acting on earlier instructions.
+
 # Ask Morrow — AI Workflow / Staging Checkpoint
 
 **Checkpoint:** 1 October 2026  

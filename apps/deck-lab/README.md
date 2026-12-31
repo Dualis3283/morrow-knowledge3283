@@ -1,4 +1,6 @@
-# Morrow Deck Lab — 0.1.2
+# Morrow Deck Lab
+
+The published APK and source ZIP are version 0.1.2. The Android build configuration in this tree is 0.1.17. Check the release notes before comparing a download with the current source.
 
 An Android prototype for importing Magic decks, practicing opening sequences on a touch playmat, and comparing short, repeatable deck tests. The black-and-gold interface uses the user's existing Compleated Loyalty playmat artwork.
 

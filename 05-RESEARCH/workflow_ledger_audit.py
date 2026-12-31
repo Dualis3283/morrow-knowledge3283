@@ -13,7 +13,7 @@ from collections import Counter
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "05-RESEARCH" / "WORKFLOW_LOG.md"
-REGISTER = ROOT / "03-WORKING_STATE" / "TASK_REGISTER.md"
+REGISTER = Path(__file__).with_name("ledger_baseline.json")
 HEAD = re.compile(r"^## Workflow\s+(\d+)\s+[—-]\s+(.+)$", re.M)
 ROW = re.compile(r"^\|\s*([^|\n]+?)\s*\|\s*([^|\n]+?)\s*\|$", re.M)
 MANDATORY = (
@@ -61,14 +61,14 @@ def audit():
                           ("Post-release defect?","post_release_defect"),
                           ("Material rework after completion declared?","material_rework")):
             counts[alias+"_"+flag(f.get(key,""))] += 1
-    register=REGISTER.read_text(encoding="utf-8")
-    reg_match=re.search(r"### Project Morrow measurement foundation[\s\S]{0,200}?\*\*Status:\*\*\s*In progress\s*[—-]\s*(\d+)\s*/\s*20",register)
-    register_count=int(reg_match.group(1)) if reg_match else None
+    register_count=json.loads(REGISTER.read_text(encoding="utf-8"))["expected_count"]
+    if type(register_count) is not int or register_count < 0:
+        raise ValueError("Invalid expected workflow count")
     issues=[]
     if ids != list(range(1,len(ids)+1)):issues.append("Non-contiguous or repeated workflow numbers")
     if required_missing:issues.append("Mandatory fields missing in at least one workflow")
-    if register_count is not None and register_count != len(rows):
-        issues.append("Working State task register and ledger counts disagree")
+    if register_count != len(rows):
+        issues.append("Structured baseline and ledger counts disagree")
     if len(rows)<20:issues.append("Twenty-workflow foundation is not complete")
     if len(rows)>=20:issues.append("Before freezing: reconcile the chronological sampling gap after 2 October, resolve defect nomenclature and validate per-action and per-conclusion denominators")
     issues.append("Defect field names vary; event-level defect discovery/catch denominators cannot safely be inferred")
@@ -104,5 +104,5 @@ if __name__=="__main__":
     args=cli.parse_args()
     if args.json:print(json.dumps(result,indent=2,ensure_ascii=False,sort_keys=True))
     else:
-        print(f"Morrow ledger: {result['count']} coded, register {result['task_register_count']}, definitions frozen: {result['metric_definition_v1_frozen']}")
+        print(f"Morrow ledger: {result['count']} coded, baseline {result['task_register_count']}, definitions frozen: {result['metric_definition_v1_frozen']}")
         for issue in result["readiness_issues"]:print("HOLD:",issue)

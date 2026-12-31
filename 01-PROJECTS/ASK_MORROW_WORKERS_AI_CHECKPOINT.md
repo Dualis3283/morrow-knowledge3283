@@ -1,3 +1,5 @@
+> Historical implementation record. Use the [current staging record](../03-WORKING_STATE/CURRENT.md#application-follow-up) before acting on earlier instructions.
+
 # Ask Morrow — Workers AI Proof-of-Concept Checkpoint
 
 **Date:** 1 October 2026  
