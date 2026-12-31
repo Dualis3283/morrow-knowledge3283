@@ -47,11 +47,9 @@ PATTERNS = {
 # text files are always scanned, even when their path is in this set.
 BINARY_REVIEW_MANIFEST = "06-SOURCES/DECK_LAB_BINARY_REVIEW.json"
 DECK_LAB_BINARY_PATHS = frozenset({
-    "apps/deck-lab/android/gradle/wrapper/gradle-wrapper.jar",
     "apps/deck-lab/downloads/morrow-deck-lab-debug.apk",
     "apps/deck-lab/downloads/source.zip",
     "apps/deck-lab/downloads/playmat-preview.png",
-    "apps/deck-lab/web/assets/playmat.webp",
 })
 
 def reviewed_binaries(root: Path, paths):

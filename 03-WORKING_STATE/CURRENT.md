@@ -6,6 +6,8 @@ That’s the question we need to test. The [strategic decision](../00-CORE/STRAT
 
 ## What earlier work can we reuse?
 
+[Find a previous example by question](../02-KNOWLEDGE/CONTEXT_BRIDGE.md#what-have-we-seen-before). Check what changed before applying the lesson or reopening a task.
+
 On 2 October the [Context Bridge pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) tested five connections. Three were accepted, one was downgraded, and one direct analogy was rejected. The old website preference had been explicitly withdrawn. The branch protection example still taught us something about safeguards even though the same mechanism wouldn’t work in another system.
 
 When a familiar problem comes up, retrieve the original example. Check what still applies, what changed, and where the analogy breaks down. Record the outcome when you use it. The pilot is complete. The [14 October decision](../00-CORE/STRATEGIC_DIRECTION_2026-10-14.md) changed the priority of application work while preserving its value as evidence.
