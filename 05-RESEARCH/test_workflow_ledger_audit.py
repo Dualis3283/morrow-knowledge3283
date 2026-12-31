@@ -15,6 +15,14 @@ class TestLedger(unittest.TestCase):
         self.assertGreaterEqual(a["count"],19)
         self.assertEqual(a["task_register_count"],a["count"])
         self.assertEqual(a["mandatory_field_coverage"],a["count"])
+    def test_baseline_requires_a_nonnegative_integer(self):
+        from unittest.mock import patch
+        for invalid in ('true', '-1', '"19"', 'null'):
+            with self.subTest(value=invalid), patch.object(mod, "REGISTER") as record:
+                record.read_text.return_value = '{"expected_count":' + invalid + '}'
+                with self.assertRaises(ValueError):
+                    mod.audit()
+
     def test_rates_require_explicit_freeze(self):
         a=mod.audit()
         if not a["metric_definition_v1_frozen"]:
