@@ -58,12 +58,8 @@ Keep the original account of what we knew at the time. If later evidence changes
 
 How much of the earlier work do we need to answer this question? Consider what’s at stake. Bring in a lesson from another project when you can explain the connection. Leave unrelated details where they are.
 
-## Operating shorthand
+## When earlier work comes up
 
-When prior context is materially relevant, ask:
+What do we know? What changed? What still applies? What might connect? What does the other person mean now?
 
-**What do we know? What changed? What still applies? What might connect? What does the other party mean now?**
-
-Then:
-
-**Context → Evidence → Pattern → Interpretation → Alternatives → Informed decision → Verification / lesson**
+Use these questions within the [operating model](OPERATING_MODEL.md#core-loop). Weigh alternatives during interpretation and check the decision with the person where their intent is unclear.

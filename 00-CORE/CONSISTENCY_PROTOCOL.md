@@ -64,6 +64,6 @@ When a consequential decision depends on the evidence, use the following checks.
 - Asset/version mismatch.
 - output/rendering defect.
 
-## Operating loop
+## When to check
 
-**Context → Pattern match → Risk score → Evidence check → Decision → Action → Outcome verification → Lesson capture**
+Use the [seven stages](OPERATING_MODEL.md#core-loop). Consider risk as you gather evidence and before you act. If the outcome differs from what you expected, record what you checked and what you’d change next time.

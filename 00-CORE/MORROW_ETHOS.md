@@ -22,7 +22,7 @@ Keep the source, the date, and an example where it helps. Say what we checked, w
 
 ### 3. Start with what was happening
 
-**Life / context → evidence → pattern → interpretation → creation or action.**
+What was the person trying to do? Start there. Follow the [seven stages](OPERATING_MODEL.md#core-loop) through to what happened and what we learned.
 
 ### 4. Question the conclusion
 
