@@ -20,6 +20,8 @@ Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LA
 
 ## Start here
 
+[What have we seen before?](02-KNOWLEDGE/CONTEXT_BRIDGE.md#what-have-we-seen-before) Start with a question and follow it back to the experience that changed how we work.
+
 - [Decision and checkpoint guide](02-KNOWLEDGE/DECISION_GUIDE.md) for choosing a direction, testing recovery, and handling corrections.
 - [Core v1 candidate specification (unratified draft)](00-CORE/MORROW_CORE_V1_DRAFT.md)
 - [Candidate conformance cases](05-RESEARCH/CORE_V1_CONFORMANCE_CASES.md)
@@ -73,7 +75,7 @@ MORROW
     └── SUPERSEDED_AND_DUPLICATES.md
 ```
 
-The numbered folders hold the project records. You’ll find the code in `apps/`, `cloudflare/`, and `scripts/`, and the repository automation in `.github/`. Compleated Loyalty is the name of a project.
+The numbered folders hold the project records. You’ll find the code in `morrow_bridge/`, `cloudflare/`, and `scripts/`, and the repository automation in `.github/`. Compleated Loyalty is the name of a project.
 
 ## Status language
 
@@ -120,6 +122,6 @@ Check the [current staging record](03-WORKING_STATE/CURRENT.md#application-follo
 
 ## Magic: The Gathering Deck Lab
 
-[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. The published downloads are version 0.1.2. Android source is at 0.1.17. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
+[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. The published downloads are version 0.1.2. Android source is at 0.1.17. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the release source](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
 
-Deck Lab uses Scryfall card data. The opponent follows a limited script, and you can use the same seed to repeat a test. You’ll need to handle complex effects and Commander rules manually. Read [how the tests work](apps/deck-lab/README.md) before drawing conclusions from a game.
+Deck Lab uses Scryfall card data. The opponent follows a limited script, and you can use the same seed to repeat a test. You’ll need to handle complex effects and Commander rules manually. Read [how the tests work](https://github.com/Dualis3283/morrow-knowledge3283/blob/e5a7acb45345e920440db51299acfc4c01087b58/apps/deck-lab/README.md) before drawing conclusions from a game.

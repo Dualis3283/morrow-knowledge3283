@@ -12,6 +12,32 @@ The Context Bridge answers:
 
 It is neither a memory dump nor a personality-prediction system.
 
+## What have we seen before?
+
+I can remember that we fixed a layout and still miss the same problem on another page. What I need to remember is that the page passed our checks while the lettering was visibly cut off. That changes what I check next time.
+
+Start with the question closest to yours. Follow the link for the circumstances, evidence, and limits of the original finding.
+
+| What are we trying to understand? | What we learned and when to use it |
+| --- | --- |
+| [Why did a page pass when it was visibly broken?](../07-ARCHIVE/WEBSITE_LAYOUT_PHOTO_CHECKPOINT_2026-10-12.md#evidence) | Laptop photos exposed clipped text inside a component. Measure the lettering against its own container, even when the page fits the screen. |
+| [Can someone comfortably use the controls?](../01-PROJECTS/WEBSITE_AND_APPS.md#live-mobile-evidence) | Three mobile controls were raised to 44px. Open collapsed sections before measuring. A hidden control has no visible height to check. |
+| [What survives a rollback?](../05-RESEARCH/WORKFLOW_LOG.md#historical-public-snapshot-retirement) | Removing content from the latest page left older deployments available. We retired 91 deployments. Recheck public copies after a privacy correction and keep recovery material in authorised storage. |
+| [Did the model produce that result?](../01-PROJECTS/MORROW_SITE_ASSISTANT.md#workers-ai-proof-of-concept-checkpoint--1-october-2026) | The response check went from 12/26 to 26/26. All 42 safety trials ran without inference. Establish which component handled a request before crediting the model. |
+| [Can we compare two answers fairly?](../05-RESEARCH/CLAUDE_PILOT_CHECKPOINT_2026-11-30.md#context-and-observations) | A proposed control had already seen the protocol. Keep the observation for investigation and exclude it from the comparison. |
+| [What if the search found nothing?](../05-RESEARCH/CLAUDE_PILOT_CHECKPOINT_2026-11-30.md#owner-endorsed-investigative-principle) | Ask whether the event would have been visible in the period and sources checked. Say what could still be missing. |
+| [Does an old preference still apply?](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md#b--historical-preference--change) | A later design decision withdrew an earlier preference. Keep the history and follow the current brief. |
+| [Can we reuse a solution from another project?](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md#c--false-direct-analogy) | A safeguard mattered in both places. The implementation only worked in one. Check what each system can actually enforce. |
+| [Why did we disagree?](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md#e--disagreement-as-discovery) | We meant different things by continuity. Ask what each person understands before choosing a solution. |
+| [Does an approved design settle the print question?](../01-PROJECTS/COMPLEATED_LOYALTY.md#design-closure--23-december-2026) | The design is closed. Physical quality needs separate evidence. Use the submitted edition if a defect is reported. |
+| [Can I safely close this tab?](../apps/deck-lab/README.md#saving-an-import) | The import worked even when storage failed. Check the final message, preserve the list, and retry without adding a second copy. |
+
+### How to keep an experience accessible
+
+Keep the full account in one place. Link to the exact section from the question or project that would lead someone back to it. Leave enough in the link’s surrounding text to explain why it matters and when it stops applying.
+
+Before removing a copy, try finding the lesson from a different project. Can you reach the original evidence, explain what changed, and tell whether any action remains? Keep unique observations and corrections. If a reader has to work offline or lacks permission to follow a link, keep a short approved explanation where they need it. Never copy private evidence into a public record to make it easier to find.
+
 ## Core flow
 
 **Current situation → candidate prior context → relevance test → freshness/change test → scope check → difference check → present connection → combined reasoning → lesson capture**

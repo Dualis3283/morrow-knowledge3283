@@ -19,6 +19,8 @@ For a handover, leave enough to answer these questions.
 
 For example, the [five-case Context Bridge pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) is complete. Three connections were accepted, one was downgraded, and one direct analogy was rejected. In that last case the safety principle still applied. The implementation didn’t transfer. Reuse that distinction when comparing projects.
 
+If a problem looks familiar, [check the earlier experience](CONTEXT_BRIDGE.md#what-have-we-seen-before). Keep new evidence with the project that produced it and link back to it from related work.
+
 ## When records disagree
 
 Use the [operating model](../00-CORE/OPERATING_MODEL.md#continuity-hierarchy) to decide what takes precedence. [Reconcile the affected records](PIPELINE_RECONCILIATION.md) and check what was actually saved. A connector badge alone tells us very little about whether we can read or write a particular file.
