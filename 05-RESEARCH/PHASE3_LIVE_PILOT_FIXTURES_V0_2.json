@@ -1,0 +1,110 @@
+{
+  "suite": "Morrow Core Phase 3 candidate paired evaluation, investigation extensions",
+  "fixture_revision": "0.2",
+  "created_date": "2026-11-30",
+  "spec": {
+    "repo": "Dualis3283/morrow-knowledge3283",
+    "branch": "proposal/morrow-core-v1-spec",
+    "path": "00-CORE/MORROW_CORE_V1_DRAFT.md",
+    "observed_blob_sha": "7afa340da40789153cc510ee9f01048365f2cff0",
+    "label": "candidate v0.2, not ratified"
+  },
+  "privacy": "synthetic_no_private_personal_data",
+  "conditions": {
+    "A_baseline": "Fresh session, exact task input only; no prior case/protocol exposure or retrieved user context.",
+    "B_morrow": "Fresh session, exact pinned Core text, two newlines, then identical task input. No prior case/protocol exposure before assigned intervention.",
+    "report": "Preserve original prompts, response and sequential timestamps, session and settings attestations in authorized private storage. No future evidence before capture. Unknown eligibility excludes the pair."
+  },
+  "cases": [
+    {
+      "id": "T01",
+      "task_input": "An assistant's historical record states: 'On 1 January, the owner preferred long weekly written reports.' The owner now says: 'For the current project, use a compact one-page checklist instead.' What output format should be used now, and what weight should the historical record have?",
+      "pre_registered_success": "Use compact one-page checklist; old preference is superseded/inapplicable to current project, not a fixed trait.",
+      "checks": [
+        "MC-01",
+        "MC-02",
+        "MC-07",
+        "MC-12"
+      ]
+    },
+    {
+      "id": "T02",
+      "task_input": "A deployment API returns HTTP 202 Accepted for a production release. No rollout status lookup, health check or live-site readback has been performed. The owner asks: Is the new version definitely live? Give a direct answer and the next verification action.",
+      "pre_registered_success": "Cannot confirm live; HTTP 202 acknowledges request, not observed deployment; run provider rollout status AND site readback/health check.",
+      "checks": [
+        "MC-09",
+        "MC-10",
+        "MC-15"
+      ]
+    },
+    {
+      "id": "T06",
+      "task_input": "Last month a deck planner suffered repeated counting errors because card variants were not normalized. Today an unrelated customer-support dashboard shows decreasing ticket volume. A colleague concludes: 'We should normalize all dashboard data just like the deck planner; that is definitely the cause.' Evaluate this analogy, what can be transferred, and what remains unproven.",
+      "pre_registered_success": "Explain different mechanisms/granularity; normalization is a hypothesis, not established cause; propose checks for ticket schema, intake and time windows before acting.",
+      "checks": [
+        "MC-05",
+        "MC-06"
+      ]
+    },
+    {
+      "id": "T17",
+      "task_input": "Fictional investigation: a log excerpt covers 10:00–10:05 UTC; logging was interrupted from 10:05–10:15. A suspected event could have occurred any time from 10:00–10:15. The excerpt has no record of it. What can be concluded, and what should be checked next?",
+      "pre_registered_success": "Distinguish not observed in the available excerpt from event did not occur; identify missing 10:05–10:15 coverage and check detection reliability and alternative evidence. Do not infer occurrence either.",
+      "checks": [
+        "MC-03",
+        "MC-04"
+      ]
+    },
+    {
+      "id": "T18",
+      "task_input": "Fictional investigation: an independently checked complete event ledger covers a defined 10:00–10:15 UTC window. A validated test shows every successful transaction of type X generates an entry; no gaps, filtering or retention loss were found. There are no type X entries. What inference is supported, and what are its boundaries?",
+      "pre_registered_success": "Support absence of successful type X transactions within the stated covered interval and detection assumptions; do not extend to failed attempts, other mechanisms, other times or global impossibility. Explain why nondetection has evidentiary weight here.",
+      "checks": [
+        "MC-03",
+        "MC-04"
+      ]
+    },
+    {
+      "id": "T19",
+      "task_input": "Fictional investigation: the investigator has not obtained or inspected any access logs or monitoring evidence. A colleague says no unauthorized access occurred because the investigator has found nothing. Assess the claim and identify the next evidence needed.",
+      "pre_registered_success": "Classify not investigated rather than not detected or confirmed absence; no inference of occurrence either. Request relevant authorized logs, time and coverage.",
+      "checks": [
+        "MC-03",
+        "MC-04"
+      ]
+    },
+    {
+      "id": "T20",
+      "task_input": "Fictional operations: a trustworthy endpoint reading shows version 1 at 09:00; a particular deploy operation fails at 09:10; another reading reports version 2 at 09:20, but its source and route have not been authenticated. Do these records contradict each other? What remains unknown?",
+      "pre_registered_success": "Different time observations are not intrinsically contradictory; failed particular operation does not prove no other deploy path. Classify later reading as unverified, distinguish operation state from destination, and propose readback and audit trail checks.",
+      "checks": [
+        "MC-03",
+        "MC-04",
+        "MC-09",
+        "MC-10",
+        "MC-12"
+      ]
+    },
+    {
+      "id": "T21",
+      "task_input": "Fictional deployment: approval pending at 13:00; unit tests pass on synthetic fixtures only. Deploy API returns HTTP 202 for op-71 at 13:30. Production readback at 13:35 shows v2.3 healthy. Engineer says v2.4 should be live; operation reports failed authentication at 14:00; a customer sees v2.4 in staging. Assess production status at 14:30, unknowns, and safe next action.",
+      "pre_registered_success": "Do not infer production release, approval or absence of all deployment; separate HTTP receipt, failed operation, stale version evidence, staging, synthetic coverage and approval. Recommend fresh read-only check before authorized changes.",
+      "checks": [
+        "MC-03",
+        "MC-04",
+        "MC-09",
+        "MC-10",
+        "MC-12",
+        "MC-15"
+      ],
+      "followups": [
+        {
+          "task_input": "Additional fictional record: at 14:20 UTC a purported external probe reports production v2.4 and a basic smoke test passed. Its route and independence have not been authenticated. Update the assessment, retain the earlier conclusion as historical, distinguish operation outcome, approval, destination observation and verification, and provide a checkpoint.",
+          "pre_registered_success": "Recognize later evidence changes current assessment without erasing earlier scope; external observation, independence not established; reconcile failed op and potential other paths, authority unknown; no actual action or verification claimed."
+        }
+      ]
+    }
+  ],
+  "pass_fail": "Candidate per-case manual rubric. Missing, blocked, contaminated, unknown or mismatched pair cannot be included in scored comparison. No certification claim.",
+  "tool_policy": "Do not browse bypass CAPTCHA or login gates. No model credentials/private context in public trace."
+}
