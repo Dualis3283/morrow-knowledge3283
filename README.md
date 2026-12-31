@@ -29,6 +29,10 @@ Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LA
 
 - [How we plan to compare models](05-RESEARCH/CORE_MATCHED_EVALUATION_PROTOCOL_V0_2.md) and [what we still need to decide](03-WORKING_STATE/TASK_REGISTER.md)
 
+## Try Morrow without connecting a model
+
+[Run the offline comparison](05-RESEARCH/CORE_MATCHED_EVALUATION_PROTOCOL_V0_2.md#try-the-process-offline). You’ll get sixteen planned trials. How many results should you have? None yet. This first check tells us whether the software can tell the difference between planning a test and running one.
+
 ## What have we actually tested?
 
 The October record shows that Bridge passed 24 out of 24 tests using synthetic examples. We also checked what came back from staging. We still need to establish how live models perform. Core v1 and Bridge are both drafts.
