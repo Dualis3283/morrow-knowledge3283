@@ -4,33 +4,11 @@ This file distils reusable lessons from website deployment, Compleated Loyalty, 
 
 Use the [decision and checkpoint guide](DECISION_GUIDE.md) when evidence changes or work passes to another person.
 
-## State and continuity
+## When records disagree
 
-- Recover the latest relevant state before asking for information already recorded.
-- Preserve chronology and corrections.
-- Separate current state from historical snapshots.
-- A curated summary is not a complete transcript or source archive.
-- Locked/approved decisions outrank older exploratory material.
-- When a state changes, record what it supersedes.
-- Keep a minimum resume record: project, date, current state, decisions, last confirmed artifacts/links, blockers, open questions, next action.
+Use the [operating model](../00-CORE/OPERATING_MODEL.md#continuity-hierarchy) to decide what takes precedence. [Reconcile the affected records](PIPELINE_RECONCILIATION.md) and check what was actually saved. A connector badge alone tells us very little about whether we can read or write a particular file.
 
-## Authority and reconciliation
-
-- For a specific project's current operational state, use the **project-specific record first**.
-- Morrow Working State is a synthesized snapshot; it must be updated when a newer project record supersedes it.
-- Durable decisions belong in the Decision Log; connector capability belongs in the Connector & Integration Layer.
-- GitHub is a versioned public-safe mirror, not automatically the newest source merely because it has a commit timestamp.
-- Foundations and Archive preserve evidence and recovery context; their old next-actions are historical unless explicitly promoted.
-- At each major checkpoint ask: **Does this new state supersede another active next-action?**
-- Do not close the checkpoint until affected broader records are reconciled and, where practical, read back.
-
-## Verification
-
-- Tool acceptance is not proof of external result.
-- Verify outcomes by independent readback when practical.
-- Distinguish planned, attempted, accepted, active, independently verified, and user confirmed.
-- Persistent writes should use **write → readback** when continuity matters.
-- When automated verification fails or is rate-limited, do not infer success.
+Use the [consistency protocol](../00-CORE/CONSISTENCY_PROTOCOL.md) to decide how much evidence a decision needs.
 
 ## Scope control
 

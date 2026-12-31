@@ -1,10 +1,10 @@
-# How to make a decision that survives a correction
+# When a correction changes a decision
 
-Use this guide when a choice commits resources, a project changes hands, or new evidence puts earlier advice in doubt. For a small reversible change, a sentence recording the choice and the check may be enough.
+Say we chose a card because we owned a spare. We’ve now found it in another deck. Keep the idea, withdraw the claim that we have a spare, and check which choices depended on it. If assembly was paused, who can ask us to resume?
 
-This is practical guidance for the [operating model](../00-CORE/OPERATING_MODEL.md). It leaves the seven stages and the status of Core v1 unchanged.
+For a simple correction, that can be enough. For a disputed decision, use the [operating model](../00-CORE/OPERATING_MODEL.md#core-loop) with the worksheet below. The [nine examples](../05-RESEARCH/CHECKPOINT_DECISIONS_2026-12-24.md) show how to check the outcome.
 
-## 1. Context — define what should happen
+## Define what should happen
 
 Start with the person who will experience the result. Name the action, its recipient, and what the person should be able to do afterwards. “Increase participation” leaves room for a feature that creates more work for the organiser. “Give quiet participants a way to contribute before the vote” gives us a test.
 
@@ -13,7 +13,7 @@ Start with the person who will experience the result. Name the action, its recip
 - Identify who owns the choice and who may authorise execution. Creative discretion can cover design while the owner retains control of resources or release.
 - Write down the non-negotiable constraints and the trade-offs you can make. Include the agreed standard of evidence. Scale effort to risk using the [consistency protocol](../00-CORE/CONSISTENCY_PROTOCOL.md).
 
-## 2. Evidence — bound each claim
+## Bound each claim
 
 Record what was observed, by whom or by which test, on what version, and within what scope. Mark estimates, inferences, and unknowns explicitly. A precise number still needs a denominator.
 
@@ -28,7 +28,7 @@ For a constrained inventory, first establish whether the source describes all ho
 
 If the agreed investigation is expensive, explain what a smaller check could establish and what it would miss. Obtain agreement before substituting a lower standard. Keep the existing hold in effect meanwhile.
 
-## 3. Pattern — find the dependency
+## Find the dependency
 
 Map the route from an input to a useful outcome. Identify the enabling step, the bottleneck, the fallback, and the recovery cost. Count distinct ways to perform a role. Two tools that both require the same unavailable service still leave one point of failure.
 
@@ -39,7 +39,7 @@ Map the route from an input to a useful outcome. Identify the enabling step, the
 
 Repeated outputs from related prompts or shared data can identify alternatives. They provide weak evidence of independent agreement. Look for an observation that could overturn the pattern.
 
-## 4. Interpretation — choose and explain
+## Choose and explain
 
 Before comparing candidates, decide what would disqualify one and how to weigh the survivors. Consider genuinely different routes. Apply the same criteria to each, including the familiar favourite. Use earlier experience to find likely failure modes while leaving room for a different solution.
 
@@ -47,7 +47,7 @@ When one choice is requested, select one. Describe the recurring experience it o
 
 A repeated failure in ordinary use may justify another direction. A local defect usually warrants a local correction first. Keep identity, current implementation, readiness, and permission to proceed separate.
 
-## 5. Action — respond to a contradiction
+## Respond to a contradiction
 
 For each disputed claim, identify its direct dependants and continue until you reach the action a person might take. Correct the recommendation where it was made. A warning buried in a later note may leave the original instruction active.
 
@@ -60,7 +60,7 @@ For each disputed claim, identify its direct dependants and continue until you r
 
 Record who can release a hold and the evidence required. If a separate restart decision is required, receiving new information only satisfies the evidence step. Follow [pipeline reconciliation](PIPELINE_RECONCILIATION.md) across the project record, task register, working summary, and dated decisions. Verify the resulting instructions agree.
 
-## 6. Verification — check the outcome in use
+## Check the outcome in use
 
 - **Printed and visual work.** Compose the subject, background, and lettering together. Inspect what the text conceals, especially faces, gestures, controls, and fine details. Check full resolution and intended size, enlarged text, narrow views, and nearby content after a local fix. Keep digital approval, submission, delivery, and physical quality separate.
 - **Publishing.** Read back the exact revision at the destination. Test the path a visitor takes. Report reachability, sitemap acceptance, indexing, and discovery separately. Each requires its own evidence.
@@ -69,7 +69,7 @@ Record who can release a hold and the evidence required. If a separate restart d
 
 Before sharing, keep primary evidence in the appropriate restricted store. Publish only the minimum transferable lesson. Review filenames, links, metadata, examples, and combinations of details against the [publication standard](../00-CORE/PUBLICATION_PRIVACY.md). Use synthetic examples where the originals would identify people or expose protected material. Inspect the final diff and destination. Treat a changed revision or audience as a reason to revisit the review.
 
-## 7. Lesson — leave a usable checkpoint
+## Leave a usable checkpoint
 
 Write enough for the next person to make the correct decision without replaying the entire conversation.
 

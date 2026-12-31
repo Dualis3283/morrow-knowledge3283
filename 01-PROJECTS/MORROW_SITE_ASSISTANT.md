@@ -1,3 +1,5 @@
+> Historical implementation record. Use the [current staging record](../03-WORKING_STATE/CURRENT.md#application-follow-up) before acting on earlier instructions.
+
 # Ask Morrow — Public Website Assistant
 
 **Status:** Phase 0 complete; public corpus definition / read-only prototype next  
