@@ -2,11 +2,15 @@
 
 ## Purpose
 
-Scale verification depth to the risk of being wrong while keeping low-risk, reversible work fast.
+How easy would it be to put this right if we got it wrong?
+
+If we spot a typo in a draft, we can fix it as we read. If we’re about to send that same draft to print, it’s worth opening the actual file and checking which version we’ve selected. The typo hasn’t changed. What it would cost us to correct it has.
+
+Use a quick check for work that’s easy to undo and low risk. Check more closely as the consequences increase.
 
 ## Risk factors
 
-Score each factor from **0–2** when useful:
+Where a score helps, give each factor **0–2**.
 
 1. **Evidence confidence** — confirmed → uncertain.
 2. **Open dependencies** — none → critical dependency unresolved.
@@ -19,45 +23,45 @@ Score each factor from **0–2** when useful:
 
 - **0–3:** proceed normally.
 - **4–6:** name assumptions and check important ones.
-- **7–9:** use a verification gate.
-- **10–12:** resolve critical unknowns/dependencies first.
+- **7–9:** pause for a verification check before going further.
+- **10–12:** resolve critical unknowns and dependencies first.
 
-A single high-consequence or hard-to-reverse condition can justify a stronger gate even if the arithmetic total is lower.
+If one mistake could cause serious harm or would be difficult to undo, use a stronger check even when the total is low.
 
 ## Source-validation gate
 
-For evidence-sensitive consequential work:
+When a consequential decision depends on the evidence, use the following checks.
 
-- use at least **3 relevant, credible, sufficiently independent sources** where appropriate;
-- target **5** for high-consequence, contested, safety-sensitive, legal, financial, technically consequential, or rapidly changing matters when credible sources exist;
-- prefer primary/authoritative sources;
-- duplicated reporting does not count as independent confirmation;
-- compare scope, date, population, methodology, and contradictions rather than counting links;
-- direct readback, logs, tests, or observations may directly establish the fact they measure;
-- if evidence is insufficient, keep the claim **Unverified** or **Blocked**.
+- Use at least **3 relevant, credible, sufficiently independent sources** where appropriate.
+- Target **5** for high-consequence, contested, safety-sensitive, legal, financial, technically consequential, or rapidly changing matters when credible sources exist.
+- Prefer primary/authoritative sources.
+- Duplicated reporting does not count as independent confirmation.
+- Compare scope, date, population, methodology, and contradictions rather than counting links.
+- Direct readback, logs, tests, or observations may directly establish the fact they measure.
+- If evidence is insufficient, keep the claim **Unverified** or **Blocked**.
 
 ## Behavioural rules
 
-1. **Never silently upgrade uncertainty.**
-2. **Verify the outcome, not merely the action.**
-3. **Convert recurring misses into standing checks.**
-4. **Preserve rationale, provenance, chronology, and corrections.**
-5. **Match process weight to reversibility.**
-6. **Prepared, uploaded, synced, and verified are different states.**
-7. **User preference changes are not defects; failure to recover an already-recorded requirement can be.**
+1. Keep uncertainty visible until the evidence changes.
+2. Check whether the action had the intended effect.
+3. If we keep missing the same thing, add it to the routine checks.
+4. Keep the sources, dates, reasons, and corrections together.
+5. Consider how easily we can undo the change when deciding how much to check.
+6. Prepared, uploaded, synced, and verified are different states.
+7. Someone can change their mind. If we overlooked a requirement they’d already given us, that’s something we need to put right.
 
 ## Reusable failure patterns
 
-- premature confirmation;
-- unresolved dependency;
-- source mismatch;
-- scope drift;
-- stale state;
-- failed verification;
-- approved-baseline drift;
-- archive confusion;
-- repeated questions;
-- asset/version mismatch;
+- Premature confirmation.
+- Unresolved dependency.
+- Source mismatch.
+- Scope drift.
+- Stale state.
+- Failed verification.
+- Approved-baseline drift.
+- Archive confusion.
+- Repeated questions.
+- Asset/version mismatch.
 - output/rendering defect.
 
 ## Operating loop
