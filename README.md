@@ -69,7 +69,7 @@ MORROW
     └── SUPERSEDED_AND_DUPLICATES.md
 ```
 
-The numbered folders hold the project records. You’ll find the code in `apps/`, `cloudflare/`, and `scripts/`, and the repository automation in `.github/`. Compleated Loyalty is the name of a project.
+The numbered folders hold the project records. You’ll find the code in `morrow_bridge/`, `cloudflare/`, and `scripts/`, and the repository automation in `.github/`. Compleated Loyalty is the name of a project.
 
 ## Status language
 
@@ -116,6 +116,10 @@ Check the [current staging record](03-WORKING_STATE/CURRENT.md#application-follo
 
 ## Magic: The Gathering Deck Lab
 
-[Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. The published downloads are version 0.1.2. Android source is at 0.1.17. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
+How much can we tell from a card appearing in an opening hand? We know it was drawn. To say it could be played, we’d have to check the available mana, the timing, and the other cards in play. That distinction between an observation and what we infer from it is why this example belongs here.
 
-Deck Lab uses Scryfall card data. The opponent follows a limited script, and you can use the same seed to repeat a test. You’ll need to handle complex effects and Commander rules manually. Read [how the tests work](apps/deck-lab/README.md) before drawing conclusions from a game.
+Development continues separately. The links below preserve the last public snapshot in this repository. See the [binary review](07-ARCHIVE/DECK_LAB_BINARY_REVIEW.json) for the exact files reviewed.
+
+[Deck Lab](https://github.com/Dualis3283/morrow-knowledge3283/tree/afc718a5f874971a19d7096cf52c6d2bc5f5604b/apps/deck-lab) is an Android and browser deck-testing prototype. The published downloads are version 0.1.2. Android source is at 0.1.17. [Download the experimental debug APK (not a release-signed build)](https://github.com/Dualis3283/morrow-knowledge3283/blob/afc718a5f874971a19d7096cf52c6d2bc5f5604b/apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](https://github.com/Dualis3283/morrow-knowledge3283/blob/afc718a5f874971a19d7096cf52c6d2bc5f5604b/apps/deck-lab/downloads/source.zip), or [view the playmat preview](https://github.com/Dualis3283/morrow-knowledge3283/blob/afc718a5f874971a19d7096cf52c6d2bc5f5604b/apps/deck-lab/downloads/playmat-preview.png).
+
+Deck Lab uses Scryfall card data. The opponent follows a limited script, and you can use the same seed to repeat a test. You’ll need to handle complex effects and Commander rules manually. Read [how the tests work](https://github.com/Dualis3283/morrow-knowledge3283/blob/afc718a5f874971a19d7096cf52c6d2bc5f5604b/apps/deck-lab/README.md) before drawing conclusions from a game.
