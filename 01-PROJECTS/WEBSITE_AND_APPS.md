@@ -1,10 +1,18 @@
 # Website and Apps
 
+## Ascension preview recovery
+
+The 13 October review found that the preview data was missing. The fallback kept the streaming links available. Later on 18 December the website change “Restore Ascension track previews” supplied the missing file.
+
+On 31 December we compared `site/releases/ascension/album.json` on the website’s main and production branches. Both pointed to the same file. All eight records contained a title, duration, and preview URL. This supersedes the earlier request to recreate the metadata. Playback was not tested in this check.
+
+If a preview fails, identify the track, compare the released metadata with the approved title, duration, and audio source, and try playing the affected clip. Check that the fallback still works when data is missing. Keep streaming links available and avoid guessing missing values.
+
 ## 18 December 2026 · Editorial review
 
 [Website PR 85](https://github.com/Dualis3283/david-walsh-site/pull/85) records the first-person introductions, project connections, and professional examples. Check the PR and production workflow for release status. The website source repository is private. [Public website](https://david-walsh.pages.dev/).
 
-Follow the [voice guidance](../00-CORE/LANGUAGE_AND_VOICE.md). Retain the published memoir excerpt, listening links, artwork, offline processing, and test coverage. Verify narrow and wide layouts after copy changes. Ascension references a missing album.json in the reviewed main snapshot. Confirm track identity and working preview sources before restoring audio.
+Follow the [voice guidance](../00-CORE/LANGUAGE_AND_VOICE.md). Retain the published memoir excerpt, listening links, artwork, offline processing, and test coverage. Verify narrow and wide layouts after copy changes. The earlier snapshot lacked album.json. The recovery record above supersedes that finding.
 
 ## Historical editorial reduction released — 13 October 2026
 

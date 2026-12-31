@@ -109,14 +109,16 @@ Do not force this structure into low-risk conversation when the connection is ob
 
 ## Initial pilot
 
-Test 3–5 existing durable records with at least:
+The [five-case pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) finished on 2 October 2026. Reuse its findings below. The original test design is preserved here for comparison if a new question warrants another trial.
+
+The plan called for 3–5 existing durable records covering the following cases.
 
 1. one genuine cross-project Jeff Goldblum-effect connection;
 2. one historical preference that must be checked for change;
 3. one false or weak analogy that should be rejected;
 4. one prior failure-pattern that produces a useful standing check.
 
-Record why each candidate was accepted, downgraded, or rejected.
+For any future comparison, record why each candidate was accepted, downgraded, or rejected.
 
 ## Evaluation
 

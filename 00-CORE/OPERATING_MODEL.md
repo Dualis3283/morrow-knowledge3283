@@ -12,6 +12,14 @@ That might be the entire answer. If they ask how often it happened, go back to t
 
 Use the seven stages for substantial work. Let the question decide how much of that work needs explaining.
 
+## What could change our minds?
+
+Start with what was happening in the person’s life or project. Check the evidence in date order. When you recognise a pattern, find the earlier example and ask where the comparison breaks down.
+
+During interpretation, consider what else could explain the result. Before acting, ask what a mistake would cost and whether we could undo it. Explain the trade-offs so the person can make an informed decision. Creating something, testing an idea, or deliberately leaving it alone can each be a reasonable outcome.
+
+Check the result in use. When you record the lesson, include the conditions that made it true. Those are often the first things worth checking next time.
+
 ## When is the work finished?
 
 If we’ve already sent a design to print, why would the next person picking it up be asked to prepare the original proof?
@@ -19,6 +27,22 @@ If we’ve already sent a design to print, why would the next person picking it 
 Keep the decision, the evidence, and what we learned. Retire the earlier instruction wherever it still appears as active. We can close the design and still have no idea how the print turned out.
 
 Record what would justify reopening the work. A damaged print might call for a replacement. A layout fault might call for an edit. Find out which happened before changing the design.
+
+## What stays useful afterwards?
+
+Keep two questions separate. Is there still something to do? When would this experience be useful again?
+
+| What we know | How to use it |
+| --- | --- |
+| Active work | Keep the next action, any hold, and who can resume it. |
+| Established lesson | Reuse it within the conditions we verified. |
+| Conditional finding | Record what would make it relevant again. |
+| Historical account | Preserve the date, circumstances, and original reasoning. |
+| Superseded decision | Link the replacement and explain what changed. |
+| Disproven assumption | Keep the counterexample and the limits of the test. |
+| Redundant copy | Consolidate only after checking for unique context, independent readers, and references that depend on it. |
+
+A closed project can contain several of these at once. Apply the distinction when using a record. Leave private evidence in its authorised location and respect retention and deletion requirements.
 
 ## Continuity hierarchy
 

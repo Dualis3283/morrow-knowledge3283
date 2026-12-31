@@ -4,11 +4,30 @@ This file distils reusable lessons from website deployment, Compleated Loyalty, 
 
 Use the [decision and checkpoint guide](DECISION_GUIDE.md) when evidence changes or work passes to another person.
 
+## If this is the only page you have
+
+Before asking someone to repeat themselves, recover the latest relevant record. A summary can leave out the very detail that matters. Check the original whenever the answer depends on exact wording, an input, or a date.
+
+For a handover, leave enough to answer these questions.
+
+- Which project and date are we talking about? What was the person trying to achieve?
+- What did we try, in what order, and where did it fail? What did we rule out and why?
+- What did we agree, what did it replace, and what was only suggested?
+- Where is the last verified version? Which checks passed and what did they actually establish?
+- What’s blocked, what’s still unknown, and who can decide whether to resume?
+- What remains to do, if anything? What change would make an earlier option worth reconsidering?
+
+For example, the [five-case Context Bridge pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) is complete. Three connections were accepted, one was downgraded, and one direct analogy was rejected. In that last case the safety principle still applied. The implementation didn’t transfer. Reuse that distinction when comparing projects.
+
 ## When records disagree
 
 Use the [operating model](../00-CORE/OPERATING_MODEL.md#continuity-hierarchy) to decide what takes precedence. [Reconcile the affected records](PIPELINE_RECONCILIATION.md) and check what was actually saved. A connector badge alone tells us very little about whether we can read or write a particular file.
 
 Use the [consistency protocol](../00-CORE/CONSISTENCY_PROTOCOL.md) to decide how much evidence a decision needs.
+
+Read the project-specific record first. Compare it with the current instruction and direct evidence. A newer Git commit can describe an older event. Keep dated decisions in the decision log and record which connector operation actually worked. Treat archived instructions as history unless someone explicitly reopens them.
+
+Before closing a checkpoint, ask which earlier instructions it supersedes. Reconcile the affected project, working state, and task records. Read back the saved result where possible. If a check fails or is rate-limited, say what remains unverified. Keep prepared, saved, uploaded, synced, and verified distinct. Only the person can confirm their acceptance.
 
 ## Scope control
 

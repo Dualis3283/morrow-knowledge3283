@@ -16,6 +16,10 @@ I want us to be able to go back through what we tried, understand how we arrived
 
 If we’ve already tried something, find out how we got on. There’s a difference between an idea that failed, one we couldn’t test, and one we simply preferred to leave for later.
 
+If we took a card out six months ago because we couldn’t get it into play, and we’ve since changed how the deck generates mana, I’d like to know which card it was. I might still leave it out. At least now I know why it’s worth looking at again.
+
+**Completion retires an obligation. It doesn’t determine the value of the experience.**
+
 ### 2. Show what we know
 
 Keep the source, the date, and an example where it helps. Say what we checked, what we think it means, and what we still need to find out. If we corrected an earlier finding, keep the correction with it.
