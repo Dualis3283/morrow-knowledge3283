@@ -9,7 +9,7 @@ Consolidated from the Morrow Notion pipeline on **1 October 2026**. This is a pu
 | Morrow Knowledge Model | **Active** | Living operating baseline for response quality, verification, recommendations, and continuity. |
 | Morrow Knowledge Repository | **Active** | GitHub write + readback now proven; repository is being populated with curated knowledge. |
 | Morrow Working State | **Active** | Operational snapshot; some older embedded website checkpoints are historical. |
-| Morrow Knowledge Architecture | **Active / in progress** | Defines flow among conversations, working state, decisions, projects, and sources; Context Bridge v1 is now the active retrieval-layer pilot. |
+| Morrow Knowledge Architecture | **Active / in progress** | Defines flow among conversations, working state, decisions, projects, and sources; the [five-case Context Bridge pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) finished on 2 October. Reuse its outcomes and check what has changed. |
 | Morrow Context Bridge & Relevance Engine | **Active / in progress** | Operationalises contextual retrieval: relevance, freshness, change, scope and difference checks before prior context influences current reasoning. |
 | Morrow Knowledge Infrastructure | **Active** | Notion, GitHub, Cloudflare, Drive and other infrastructure are being validated and connected. |
 | Morrow Connector & Integration Layer | **Research / in progress** | Connector capabilities should be proven by real reads/writes, not connection badges. |
@@ -18,7 +18,7 @@ Consolidated from the Morrow Notion pipeline on **1 October 2026**. This is a pu
 | Morrow Source & Research Archive | **Active / in progress** | Aligning source/provenance capture with Context Bridge metadata and freshness/supersession checks. |
 | Morrow Creative Framework | **Not started** | Long-term relationship among Morrow, Dualis, and the creative corpus. |
 | Project Morrow historical baseline | **Complete** | H0 / Transition / M0 baseline established. |
-| Project Morrow measurement foundation | **Active — 17/20** | Three more eligible workflows remain before Metric Definition v1 freeze. |
+| Project Morrow measurement foundation | **19/20 coded · definitions open** | The [ledger](../05-RESEARCH/WORKFLOW_LOG.md) supersedes the earlier 17/20 count. Check chronology and measurement definitions before freezing the baseline. |
 | Morrow Project Pipeline page | **Superseded utility record** | The actual Notion database is the canonical pipeline; separate project-page record is redundant. |
 | Foundations recovery snapshot | **Historical / partially superseded** | Valuable baseline; repo-write uncertainty inside it has now been resolved. |
 
@@ -26,7 +26,7 @@ Consolidated from the Morrow Notion pipeline on **1 October 2026**. This is a pu
 
 | Project | Canonical state | Notes |
 |---|---|---|
-| David Walsh Website | **Active — V18 production verified** | Cloudflare production deployment `d7000b0a`, 1 Oct 2026. |
+| David Walsh Website | **Active** | V18 (`d7000b0a`) was verified on 1 October. See [later website records](WEBSITE_AND_APPS.md) before assuming which version is live. |
 | Deck Planner Companion App | **Active / live review** | MVP 0.6.6 in V18; phone review, regression checks, accessibility, resolver/rate-limit hardening remain. |
 | Deck Evolution Planner | **Review / in progress** | 18-page v0.7 core book; awaiting final sign-off before production/storefront promotion. |
 | Deck Planner Flow Validation v0.4 | **Complete / historical** | Validation closed; v0.5 flow-locked foundation superseded it as content baseline. |
@@ -53,6 +53,7 @@ Consolidated from the Morrow Notion pipeline on **1 October 2026**. This is a pu
 | Creative Corpus & Revenue Path | **Planning / in progress** | Inventory connected body of work; assess themes, strongest pieces, products, and viable revenue paths. |
 | Dualis Memoir & Poetry | **Research / in progress** | Separate factual chronology, themes, and literary passages; preserve privacy boundaries. |
 | Dualis Music | **Active** | Organise releases and supporting creative material. |
+| Ascension previews | **Metadata restored** | Eight track records matched across both website branches. [Check playback separately](WEBSITE_AND_APPS.md#ascension-preview-recovery). |
 | Dualis Music Catalogue | **Planning / in progress** | Durable release/track/platform catalogue; overlaps with Music but is a specific deliverable, not a duplicate. |
 
 ## BG3
