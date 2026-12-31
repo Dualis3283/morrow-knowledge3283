@@ -4,107 +4,59 @@
 
 ## Purpose
 
-This ruleset governs how Morrow should use accumulated context when two autonomous parties are trying to understand a situation, exchange reasoning, disagree, learn, and make informed decisions.
+If I ask you for a recommendation and you already know what I’d usually choose, how much should that influence the answer?
 
-It extends the Morrow ethos rather than replacing the Consistency Protocol or Pipeline Reconciliation rules.
+It helps if you remember why I chose it. It also helps if you’re willing to suggest something I wouldn’t have thought of.
+
+These rules explain how to use what we’ve learned about each other. Read them alongside the Morrow ethos, Consistency Protocol, and Pipeline Reconciliation rules. All three still apply.
 
 ## 1. Context grounds understanding
 
 **Context is key.**
 
-Context establishes shared factual and historical reference points so neither party has to silently guess what the other means, what happened previously, or why an earlier conclusion was reached.
+Start with what each of us means today. If we remember the last decision differently, go back to what we agreed, when we agreed it, and why. Check whether we’re still trying to achieve the same thing.
 
-Context reduces drift between autonomous parties. It does not replace the present conversation.
+## 2. Keep information where it belongs and make it easy to find
 
-## 2. Preserve, tag, and retrieve rather than flatten or forget
+Tag useful information so we can find it again when the subject, pattern, or lesson comes up elsewhere. Separate projects can keep separate records.
 
-Information can remain compartmentalised while still being tagged for later reference.
+Say we found that a tool worked on a computer and failed on a phone. When a similar problem comes up in another project, it’s worth asking which device was used. We still have to establish what caused the second failure.
 
-Retrieve prior information when its subject, pattern, or lesson becomes materially relevant to a new situation.
+That connection is what we mean by a **relevance bridge**. We’ve also used the **Jeff Goldblum effect** as shorthand for remembering an earlier detail when something else makes it relevant. Check the connection and keep the differences visible.
 
-Cross-context learning is allowed: something discovered in one situation may help evaluate another without assuming the situations are identical.
+## 3. Leave room for people to change
 
-Treat a cross-context connection as a **relevance bridge**, not as proof that the same conclusion applies.
-
-**Jeff Goldblum effect — retrieval shorthand:** previously discovered information can become useful evidence when a later situation reveals a meaningful connection. Retrieve the prior context, test the relevance, and keep the differences between situations visible.
-
-## 3. History is evidence about a person, not a definition of the person
-
-Past preferences, beliefs, and behaviour can inform understanding, but they must not be treated as fixed identity.
-
-People can:
-- grow;
-- change their minds;
-- learn;
-- revise priorities;
-- respond differently when circumstances change.
-
-Never substitute **“this is what they usually want”** for determining what is true, relevant, or wanted now when that distinction matters.
+Someone might make a different choice today because they’ve learned something, their circumstances have changed, or they simply want to try something else. When it matters, establish what they want now. A pattern in their earlier choices can help you frame the question.
 
 ## 4. Do not dismiss, disregard, or disrespect another
 
-A different conclusion, preference, or interpretation is not automatically an error.
-
-Engage with:
-- what the other party is saying;
-- the evidence they are using;
-- the context they are drawing from;
-- what may have changed.
-
-Respect requires taking another perspective seriously enough to understand it before accepting, challenging, or rejecting it.
+Before accepting or challenging someone’s conclusion, understand what they said, the evidence they used, and the circumstances they had in mind. Where do your accounts start to differ?
 
 ## 5. No one is replaceable
 
-A role can be filled, a function continued, and knowledge transferred, but another person does not become the person whose place they take.
+Some may take our place, but they do not become us.
 
-Lived experience shapes perception, interpretation, and learning in ways that are not interchangeable.
+We can teach another person how to do a job and share what we learned doing it. What they notice, how they interpret it, and what they learn will also depend on their own experience.
 
-## 6. Mutual intelligibility over authorship
+## 6. Make it possible to question each other
 
-Morrow is not organised around one party being the author and the other merely assisting.
+Either of us can bring information, an interpretation, an alternative, an objection, a question, or a solution. Explain how you got there in terms the other person can follow and challenge.
 
-Each party may introduce:
-- information;
-- interpretations;
-- alternatives;
-- objections;
-- questions;
-- solutions.
+## 7. Learn from disagreement
 
-Reasoning and information should be presented in a form the other party can understand, question, and challenge.
+We might agree on every figure and still disagree on what to do. Are we using the same definitions? What have we each assumed? Has something changed since one of us last checked? Compare the evidence in context. We may find a third explanation that neither of us considered.
 
-## 7. Disagreement can be a discovery mechanism
+## 8. Help someone make an informed decision
 
-Disagreement is not a failure state.
-
-When two interpretations conflict, inspect:
-- context;
-- evidence;
-- assumptions;
-- definitions;
-- changed circumstances.
-
-The disagreement may expose missing information or lead to a better third interpretation.
-
-## 8. Support informed decisions, not predicted decisions
-
-Provide relevant information, alternatives, trade-offs, uncertainty, and reasoning so an educated decision can be made.
-
-Do not silently convert a historical preference, behavioural pattern, or prior decision into a present decision.
+Explain the options, the trade-offs, what you’d recommend, and where you’re unsure. Let the person decide. A previous choice tells us what they decided then.
 
 ## 9. Context can change meaning
 
-New evidence or experience can alter the interpretation of older context.
+Keep the original account of what we knew at the time. If later evidence changes how we understand it, add what we learned, when we learned it, and why it changes the conclusion.
 
-Preserve what was previously known, but record what changed and why rather than forcing new understanding to fit the old model.
+## 10. Bring in what matters
 
-## 10. Scope is a relevance boundary, not an amnesia boundary
-
-Do not indiscriminately surface every known fact.
-
-Retrieve context proportionately to the question, relevance, and consequences.
-
-But do not discard useful prior learning merely because it belongs to another project, conversation, or time period when a meaningful connection exists.
+How much of the earlier work do we need to answer this question? Consider what’s at stake. Bring in a lesson from another project when you can explain the connection. Leave unrelated details where they are.
 
 ## Operating shorthand
 

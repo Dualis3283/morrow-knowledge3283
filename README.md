@@ -1,14 +1,18 @@
 # Morrow Knowledge
 
+Let’s say we spent the last six months building a deck. We’ve gone through the collection, tried different combinations, played a few games, and taken cards out that we were convinced would work.
+
+Now I give you the deck list.
+
+How much of what we learned have I actually given you?
+
+You can see the cards we kept. What you can’t see is the one we took out because we could never get it into play in time. And if we’ve since changed how the deck generates mana, that’s probably one of the first cards I’d want to look at again.
+
+That’s where Morrow comes in. I want to be able to pick up where we left off, understand why we made a decision, and question it when something changes. I’d also like Morrow to tell me if I’ve overlooked something and explain how it came to that conclusion.
+
 **Morrow helps understanding compound without allowing history to become a cage.**
 
-Morrow is an evidence-led framework for reasoning, knowledge continuity, verification and human–AI collaboration. It helps transform observations into understanding, decisions and verifiable action across models, platforms and tools.
-
-This repository contains the public-safe, versioned methodology, reference implementations and evidence for Project Morrow. Development is active; universal compatibility is an engineering aim and worldwide adoption an aspiration, not an established result.
-
-## Why keep the reasoning?
-
-Imagine reopening a project six months later. You can see what changed, but why did you choose that approach? Which alternatives failed, and would you make the same choice today?
+This is where we keep the method, the code we’ve written to try it out, and the results we can share publicly. We’re working towards using Morrow across different models, platforms, and tools. How well it works on each is something we have to test.
 
 Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LANGUAGE_AND_VOICE.md), or [Mythos candidate](00-CORE/MORROW_MYTHOS.md). The [website record](01-PROJECTS/WEBSITE_AND_APPS.md) connects these ideas to the work.
 
@@ -20,9 +24,13 @@ Start with the [ethos](00-CORE/MORROW_ETHOS.md), [language and voice](00-CORE/LA
 - [Current Working State](03-WORKING_STATE/CURRENT.md) and [30 November public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md)
 - [Contributing](CONTRIBUTING.md) and [security reporting](SECURITY.md)
 
-**Verification boundary:** Core v1 and Bridge remain draft; the October record reports 24/24 synthetic Bridge tests and staged readback, not live model conformance. The public Cloudflare Worker is a source candidate, not an established live release; follow [issue #40](https://github.com/Dualis3283/morrow-knowledge3283/issues/40). Existing initiatives support the owner-approved [strategic direction](00-CORE/STRATEGIC_DIRECTION_2026-10-14.md).
+## What have we actually tested?
 
-## Canonical structure
+The October record shows that Bridge passed 24 out of 24 tests using synthetic examples. We also checked what came back from staging. We still need to establish how live models perform. Core v1 and Bridge are both drafts.
+
+You can read the code for the public Cloudflare Worker here. Check [issue #40](https://github.com/Dualis3283/morrow-knowledge3283/issues/40) for deployment progress and the [agreed direction](00-CORE/STRATEGIC_DIRECTION_2026-10-14.md) for what we’re working towards.
+
+## Where things live
 
 ```text
 MORROW
@@ -56,38 +64,40 @@ MORROW
     └── SUPERSEDED_AND_DUPLICATES.md
 ```
 
-The numbered directories above are the canonical knowledge structure. `apps/`, `cloudflare/`, and `scripts/` contain supporting implementations and tooling; `.github/` contains repository automation. Compleated Loyalty is an intentional project name.
+The numbered folders hold the project records. You’ll find the code in `apps/`, `cloudflare/`, and `scripts/`, and the repository automation in `.github/`. Compleated Loyalty is the name of a project.
 
 ## Status language
 
-Morrow distinguishes these states:
+If I ask you to save a deck and you tell me it’s done, I’m going to close the tab. When I come back, can I open the same list with the changes I just made?
+
+Keep track of how far the work got.
 
 **planned → attempted → accepted → active → independently verified → user confirmed**
 
-And for persistent work:
+For files, say which of these you’ve checked.
 
 **prepared ≠ saved ≠ uploaded ≠ synced ≠ verified**
 
-A tool reporting success is not enough when the destination can be checked independently.
+Where you can, open the copy at its destination and check it.
 
-## Housekeeping rule
+## What’s worth keeping?
 
-The repository is curated rather than being a transcript dump.
+Keep enough for someone else to follow the work without having to read every conversation.
 
-- **CORE** contains durable principles.
-- **PROJECTS** contains deliverables, constraints, and project-specific state.
-- **KNOWLEDGE** contains reusable findings and best practices.
-- **WORKING_STATE** contains the latest operational snapshot and task register.
-- **DECISIONS** preserves dated choices, alternatives, and reversal criteria.
-- **RESEARCH** contains provisional or measurement-oriented work.
-- **SOURCES** points back to authoritative records.
-- **ARCHIVE** retains superseded states, duplicate records, and historical baselines without allowing them to masquerade as current state.
+- **CORE** explains the principles we keep coming back to.
+- **PROJECTS** records what we’re building and the limits we agreed to work within.
+- **KNOWLEDGE** keeps what we learned that could help elsewhere.
+- **WORKING_STATE** tells you where we left off and what’s outstanding.
+- **DECISIONS** records when and why we chose an approach, what else we considered, and what would make us reconsider.
+- **RESEARCH** holds the questions we’re still testing and how we measure the results.
+- **SOURCES** tells you where to check the original evidence.
+- **ARCHIVE** keeps earlier versions so you can trace what changed.
 
-## Public-safety boundary
+## What can we share?
 
-This repository is public. Sensitive personal history, private files, unpublished source material, credentials, private identifiers, and protected source content do **not** belong here. Public-safe summaries may point back to private authoritative records in Notion or other controlled storage when continuity requires it.
+This repository is public. Keep personal history, private files, unpublished material, credentials, private identifiers, and protected content out of it. Where needed, a public summary can point to a restricted record in Notion or another controlled location without disclosing private details.
 
-The [Contextual Exposure Assessment candidate](00-CORE/CONTEXTUAL_EXPOSURE_ASSESSMENT.md) supplements the publication privacy standard with review of combined information exposure.
+Read the proposed [Contextual Exposure Assessment](00-CORE/CONTEXTUAL_EXPOSURE_ASSESSMENT.md) alongside the publication privacy standard. What could someone work out by reading two entries together?
 
 ## Checkpoints and ongoing work
 
@@ -95,17 +105,13 @@ See [Current Working State](03-WORKING_STATE/CURRENT.md) and [Task Register](03-
 
 The [30 November 2026 public readiness checkpoint](03-WORKING_STATE/PUBLIC_READINESS_2026-11-30.md) records the scope reviewed on that date. The detailed pipeline audit of **19 October 2026** and consolidation of 2 October 2026 are historical snapshots. See [pipeline audit](05-RESEARCH/MORROW_PIPELINE_AUDIT_2026-10-19.md).
 
+### Ask Morrow
 
-### Ask Morrow staging
-- `01-PROJECTS/ASK_MORROW_PHASE1C_STATUS.md` — current staging prototype evidence and remaining evaluation gate.
-
-
-### Ask Morrow Workers AI
-- `01-PROJECTS/ASK_MORROW_WORKERS_AI_CHECKPOINT.md` — free-provider evaluation, cost evidence, response-gate results and remaining system/UX gate.
-
+- [What we tried in staging](01-PROJECTS/ASK_MORROW_PHASE1C_STATUS.md) covers the prototype and the evaluation still to do.
+- [Workers AI results](01-PROJECTS/ASK_MORROW_WORKERS_AI_CHECKPOINT.md) cover the free provider, costs, response checks, and what remains to be tested across the system and interface.
 
 ## Magic: The Gathering Deck Lab
 
 [Deck Lab](apps/deck-lab/) is an Android and browser deck-testing prototype. [Download the experimental debug APK (not a release-signed build)](apps/deck-lab/downloads/morrow-deck-lab-debug.apk), [get the source and instructions](apps/deck-lab/downloads/source.zip), or [view the playmat preview](apps/deck-lab/downloads/playmat-preview.png).
 
-It uses Scryfall card data and a bounded, seeded scripted opponent; complex effects and Commander rules require manual handling. See [instructions and validation](apps/deck-lab/README.md) before interpreting results.
+Deck Lab uses Scryfall card data. The opponent follows a limited script, and you can use the same seed to repeat a test. You’ll need to handle complex effects and Commander rules manually. Read [how the tests work](apps/deck-lab/README.md) before drawing conclusions from a game.
