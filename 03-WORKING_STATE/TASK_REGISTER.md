@@ -85,10 +85,6 @@ Consolidated from Notion pipeline status plus live external verification.
 
 ## NEXT
 
-### Compleated Loyalty physical proof
-**Status:** Redesign complete; production validation pending  
-**Next:** print representative proof from Print Master v2 at Actual Size.
-
 ### Project Morrow measurement foundation
 **Status:** In progress — 19/20 coded workflows (last dated 2 October 2026); chronological sampling gap and schema issues remain.  
 **Next:** identify and code the first still-eligible unlogged workflow after 2 October, rather than picking a convenient recent task; reconcile per-action verification and per-conclusion traceability denominators before freezing Metric Definition v1. Run the offline workflow ledger audit for current raw counts; do not publish improvement percentages.
@@ -155,7 +151,7 @@ Consolidated from Notion pipeline status plus live external verification.
 
 - Magic Quick-Reference Guide — complete.
 - Deck Planner Flow Validation v0.4 — complete; superseded as active baseline by later flow-locked work.
-- Compleated Loyalty redesign tickets — closure consolidated under canonical final archive.
+- [Compleated Loyalty](../01-PROJECTS/COMPLEATED_LOYALTY.md) design closed on 23 December. The earlier v2 proof task is retired. Physical quality remains unverified.
 - 23 Sep mixed chat backup — recovery archive, not an active task.
 - FitzChivalry character study — complete reference.
 - Project Morrow historical baseline checkpoint — complete.

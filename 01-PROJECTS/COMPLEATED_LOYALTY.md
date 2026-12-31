@@ -1,10 +1,10 @@
 # Compleated Loyalty
 
-## Canonical state
+## Design closure · 23 December 2026
 
-**Redesign:** complete  
-**Digital production master:** Print Master v2 approved  
-**Physical print approval:** pending representative proof
+Design work is closed. Physical quality remains unverified.
+The earlier Print Master v2 remains a historical reference.
+Use the final approved handoff for any future comparison. It supersedes earlier layout and print instructions where they conflict.
 
 Naming lock:
 - **Compleated Loyalty** = deck / overall project.
@@ -53,7 +53,7 @@ Emblems are:
 - mechanically sourced from authoritative text;
 - allowed to share world language without sharing card layout.
 
-## Print production
+## Historical print production specifications
 
 Locked geometry:
 - trim: **63.5 × 88.9 mm**
@@ -66,7 +66,7 @@ Locked geometry:
 
 Defect: duplicated/overlapping token text because already-typeset token images received a second production text layer.
 
-### Print Master v2 — canonical digital master
+### Print Master v2 — historical digital master
 
 Correction:
 - approved token faces used directly;
@@ -82,7 +82,7 @@ Physical proof should inspect:
 - trim tolerance;
 - bleed;
 - corner cutting;
-- duplex registration;
+- registration where applicable.
 - smallest rules text;
 - token labels;
 - emblem legibility;
@@ -107,6 +107,6 @@ A physical defect triggers a targeted production correction, not an automatic re
 11. A website should curate rather than reproduce an archive.
 12. Early success proves the idea; refinement makes it coherent.
 
-## Current next action
+## Follow-up only if physical feedback arrives
 
-Run one representative physical proof from Print Master v2 at **100% / Actual Size** and record printer, stock, scaling, duplex settings, trim/cutter behaviour, and colour observations.
+No further design work is scheduled. If feedback arrives, compare legibility, shadow detail, and trim with the submitted edition. Record any defect before reopening the affected work.

@@ -1,5 +1,9 @@
 # Decision Log
 
+## 23 December 2026 — Compleated Loyalty design closure
+
+The [project handoff](../01-PROJECTS/COMPLEATED_LOYALTY.md) supersedes the September v2 proof action. Preserve that record as history. Design closure and physical acceptance remain separate. Reopen affected work only on a documented defect or a new brief.
+
 ## ADR-001 — Independent context layer and model-agnostic interchange (19 October 2026)
 
 **Decision authority:** Owner-directed architectural principle, consistent with the owner-approved 14 October P0 strategy.  

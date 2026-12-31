@@ -178,14 +178,13 @@ The owner's physical laptop photos revealed clipped hero typography, clipped MOR
 ### Next
 - Continue using the proven feature → PR → QA → `main` → promotion → `production` path for substantive website changes.
 - Optional future improvement: GitHub Pro could add native branch protection on this private repo; do not make the repo public solely for that feature.
-- Compleated Loyalty physical print proof from Print Master v2.
 - Continue MTG collection/deck knowledge.
 - Continue Dualis catalogue/corpus organisation.
 
 ## Completed / locked
 
 - Compleated Loyalty redesign.
-- Print Master v2 digital production master.
+- [Compleated Loyalty handoff](../01-PROJECTS/COMPLEATED_LOYALTY.md) supersedes the earlier proof task. Physical quality remains unverified.
 - Magic Quick-Reference Guide checkpoint.
 - Deck Planner flow validation checkpoint.
 - Project Morrow historical H0/Transition/M0 baseline.

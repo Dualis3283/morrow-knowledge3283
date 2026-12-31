@@ -2,6 +2,8 @@
 
 This file distils reusable lessons from website deployment, Compleated Loyalty, MTG analysis, artifact production, connector work, and Morrow continuity work.
 
+Use the [decision and checkpoint guide](DECISION_GUIDE.md) when evidence changes or work passes to another person.
+
 ## State and continuity
 
 - Recover the latest relevant state before asking for information already recorded.
@@ -78,6 +80,10 @@ This file distils reusable lessons from website deployment, Compleated Loyalty, 
 - Use the work itself as evidence of capability.
 - Public presentation should reveal enough to create interest without requiring total personal disclosure.
 - A coherent narrative is often stronger than a complete catalogue.
+
+## Related research
+
+[What still holds after a correction?](../05-RESEARCH/CHECKPOINT_DECISIONS_2026-12-24.md) offers a proposed worksheet and review cases for disputed decisions.
 
 ## Housekeeping
 
