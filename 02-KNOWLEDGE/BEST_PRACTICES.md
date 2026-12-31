@@ -17,6 +17,8 @@ For a handover, leave enough to answer these questions.
 - What’s blocked, what’s still unknown, and who can decide whether to resume?
 - What remains to do, if anything? What change would make an earlier option worth reconsidering?
 
+When the work changes Morrow, keep the reusable finding in Git. Link the evidence and the next open question from the working state. Record what you tested, what failed and how someone else can repeat the check. Keep private conversations and raw responses outside the public repository. If the decision changed, identify the earlier instruction it replaces. A [short handover](CONTEXT_BRIDGE.md#what-changes-when-the-answer-is-shorter) should still tell the next person when to leave completed work alone.
+
 For example, the [five-case Context Bridge pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) is complete. Three connections were accepted, one was downgraded, and one direct analogy was rejected. In that last case the safety principle still applied. The implementation didn’t transfer. Reuse that distinction when comparing projects.
 
 If a problem looks familiar, [check the earlier experience](CONTEXT_BRIDGE.md#what-have-we-seen-before). Keep new evidence with the project that produced it and link back to it from related work.
