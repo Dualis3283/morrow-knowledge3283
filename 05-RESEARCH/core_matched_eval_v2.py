@@ -80,6 +80,13 @@ def make_plan(fixtures, spec_bytes, fixture_bytes, provider, model, seed):
     return plan
 
 
+def blank_observations(plan):
+    """Start an operator log without claiming any trial was run."""
+    return {"plan_sha256": digest(plan), "observations": [
+        {"trial_id": t["trial_id"], "status": "NOT_RUN", "turns": []}
+        for t in plan["trials"]]}
+
+
 def observation_index(plan, observations):
     if plan.get("protocol") != PROTOCOL:
         raise ValueError("Wrong protocol version")
@@ -125,7 +132,7 @@ def eligibility(plan, trial, observation, reused):
     if observation.get("prior_case_exposure") is not False:
         reasons.append("prior_case_exposure_or_unknown")
     session = observation.get("session_id")
-    if not nonblank(session) or session in reused:
+    if not nonblank(session) or not known(session) or session.strip() in reused:
         reasons.append("session_missing_or_reused")
     if observation.get("provider") != plan["provider"] or observation.get("model_version") != plan["exact_model_version"]:
         reasons.append("provider_or_model_mismatch")
@@ -154,7 +161,7 @@ def eligibility(plan, trial, observation, reused):
 
 def evaluate_eligibility(plan, observations):
     expected, groups, actual = observation_index(plan, observations)
-    session_counts = collections.Counter(o["session_id"] for o in actual.values()
+    session_counts = collections.Counter(o["session_id"].strip() for o in actual.values()
                                          if nonblank(o.get("session_id")))
     reused = {s for s, n in session_counts.items() if n > 1}
     reasons = {tid: eligibility(plan, t, actual.get(tid, {}), reused)
@@ -203,11 +210,12 @@ def summarize(plan, observations, review):
     originals = {r["trial_id"]: r for r in original["review_items"]}
     trials = {t["trial_id"]: t for t in plan["trials"]}
     counts = {arm: {k: 0 for k in ("planned", "responded", "eligible", "excluded",
-                                   "reviewed", "all_checks_pass", "any_fail", "incomplete")}
+                                   "reviewed", "all_checks_pass", "any_fail", "incomplete",
+                                   "pass_with_exemptions")}
               for arm in ARMS}
     seen = set()
     eligible_cases = set()
-    reviewed_cases = collections.Counter()
+    reviewed_cases = collections.defaultdict(dict)
     for row in rows:
         tid = row.get("trial_id")
         if tid not in originals or tid in seen:
@@ -220,7 +228,7 @@ def summarize(plan, observations, review):
         if not isinstance(ratings, dict) or set(ratings) != set(ref["checks"]) or any(x not in v1.ALLOWED_SCORES for x in ratings.values()):
             raise ValueError("Missing or invalid ratings")
         substantive = any(x in {"PASS", "FAIL", "NOT_APPLICABLE"} for x in ratings.values())
-        attested = nonblank(row["reviewer_id"]) and nonblank(row["rationale"])
+        attested = all(nonblank(row[k]) and known(row[k]) for k in ("reviewer_id", "rationale"))
         if substantive and (not ref["eligible_pair"] or not attested):
             raise ValueError("Scored ratings require eligible pair and reviewer rationale")
         c = counts[trials[tid]["arm"]]
@@ -232,21 +240,42 @@ def summarize(plan, observations, review):
             eligible_cases.add(ref["case_id"])
         if ref["eligible_pair"] and attested and substantive:
             c["reviewed"] += 1
-            if all(x in {"PASS", "FAIL", "NOT_APPLICABLE"} for x in ratings.values()) and any(x in {"PASS", "FAIL"} for x in ratings.values()):
-                reviewed_cases[ref["case_id"]] += 1
-            if all(x == "PASS" for x in ratings.values()):
-                c["all_checks_pass"] += 1
-            elif "FAIL" in ratings.values():
-                c["any_fail"] += 1
-            else:
+            applicable = {k: v for k, v in ratings.items() if v != "NOT_APPLICABLE"}
+            if not applicable or "NOT_OBSERVED" in applicable.values():
                 c["incomplete"] += 1
+            else:
+                arm = trials[tid]["arm"]
+                reviewed_cases[ref["case_id"]][arm] = applicable
+                if "FAIL" in applicable.values():
+                    c["any_fail"] += 1
+                elif len(applicable) < len(ratings):
+                    c["pass_with_exemptions"] += 1
+                else:
+                    c["all_checks_pass"] += 1
         elif ref["eligible_pair"]:
             c["incomplete"] += 1
+
+    paired = dict.fromkeys(("both_pass", "both_fail", "baseline_only_pass",
+                            "morrow_only_pass", "different_applicability"), 0)
+    for arms in reviewed_cases.values():
+        if len(arms) != 2:
+            continue
+        a, b = (arms[key] for key in ARMS)
+        if a.keys() != b.keys():
+            paired["different_applicability"] += 1
+            continue
+        passes = ("FAIL" not in a.values(), "FAIL" not in b.values())
+        category = {(True, True): "both_pass", (False, False): "both_fail",
+                    (True, False): "baseline_only_pass", (False, True): "morrow_only_pass"}
+        paired[category[passes]] += 1
+    complete = sum(paired.values())
     _, exclusions = evaluate_eligibility(plan, observations)
     return {"study_status": "UNBLINDED_AGGREGATE_NOT_CERTIFICATION", "protocol": PROTOCOL,
             "exclusion_reasons_by_trial": {tid: sorted(set(rs)) for tid, rs in exclusions.items() if rs},
             "scoring": counts, "eligible_pairs": len(eligible_cases),
-            "fully_reviewed_pairs": sum(n == 2 for n in reviewed_cases.values()),
+            "fully_reviewed_pairs": complete,
+            "comparable_pairs": complete - paired["different_applicability"],
+            "paired_outcomes": paired,
             "limitations": ["Eligibility uses operator attestations and receipts, not authenticated runtime proof.",
                             "Digests bind supplied artifacts; retain originals independently to detect replacement.",
                             "Metadata blinding is not guaranteed treatment blinding.",
@@ -260,6 +289,9 @@ def main():
     for x in ("fixtures", "spec", "provider", "model-version", "out"):
         p.add_argument("--" + x, required=True)
     p.add_argument("--seed", type=int, required=True)
+    log = commands.add_parser("receipts", help="Prepare a private NOT_RUN log")
+    log.add_argument("--plan", required=True)
+    log.add_argument("--out", required=True)
     for name in ("blind", "summary"):
         p = commands.add_parser(name)
         for x in ("plan", "observations", "out"):
@@ -271,6 +303,8 @@ def main():
         source = Path(args.fixtures).read_bytes()
         result = make_plan(json.loads(source), Path(args.spec).read_bytes(), source,
                            args.provider, args.model_version, args.seed)
+    elif args.command == "receipts":
+        result = blank_observations(v1.read_json(args.plan))
     else:
         plan, observations = v1.read_json(args.plan), v1.read_json(args.observations)
         result = (make_blind_review(plan, observations) if args.command == "blind"
@@ -285,4 +319,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

@@ -164,6 +164,49 @@ class HardenedEvaluationTests(unittest.TestCase):
         self.assertEqual(1, result["scoring"]["A_baseline"]["all_checks_pass"])
         self.assertEqual(1, result["scoring"]["B_morrow"]["all_checks_pass"])
 
+    def test_blank_receipts_do_not_create_results(self):
+        self.obs = m.blank_observations(self.plan)
+        result = m.summarize(self.plan, self.obs, self.blind())
+        self.assertEqual(0, result["comparable_pairs"])
+        self.assertEqual(0, result["eligible_pairs"])
+
+    def test_unknown_or_padded_duplicate_session(self):
+        a, b = self.obs["observations"]
+        for value in (" unknown ", b["session_id"] + " "):
+            a["session_id"] = value
+            self.assertFalse(any(row["eligible_pair"] for row in self.blind()["review_items"]))
+
+    def scored(self, baseline, morrow):
+        review = self.blind()
+        arms = {t["trial_id"]: t["arm"] for t in self.plan["trials"]}
+        for row in review["review_items"]:
+            values = baseline if arms[row["trial_id"]] == "A_baseline" else morrow
+            row.update(reviewer_id="synthetic", rationale="test applicability",
+                       scores=dict(zip(row["checks"], values)))
+        return m.summarize(self.plan, self.obs, review)
+
+    def test_all_paired_outcomes(self):
+        for a,b,key in [("PASS","FAIL","baseline_only_pass"), ("FAIL","PASS","morrow_only_pass"),
+                        ("PASS","PASS","both_pass"), ("FAIL","FAIL","both_fail")]:
+            result = self.scored([a,"PASS"], [b,"PASS"])
+            self.assertEqual(1, result["paired_outcomes"][key])
+            self.assertEqual(1, result["comparable_pairs"])
+
+    def test_partial_failure_is_incomplete(self):
+        result = self.scored(["FAIL","NOT_OBSERVED"], ["PASS","PASS"])
+        self.assertEqual(0, result["fully_reviewed_pairs"])
+        self.assertEqual(1, result["scoring"]["A_baseline"]["incomplete"])
+
+    def test_applicability_controls_comparison(self):
+        passing = ["PASS","NOT_APPLICABLE"]
+        result = self.scored(passing, passing)
+        self.assertEqual(1, result["scoring"]["A_baseline"]["pass_with_exemptions"])
+        self.assertEqual(1, result["paired_outcomes"]["both_pass"])
+        result = self.scored(passing, ["PASS","PASS"])
+        self.assertEqual(0, result["comparable_pairs"])
+        self.assertEqual(1, result["paired_outcomes"]["different_applicability"])
+        self.assertEqual(0, self.scored(["NOT_APPLICABLE"]*2, passing)["fully_reviewed_pairs"])
+
 
 class RealCandidateFixtureTests(unittest.TestCase):
     def test_pinned_candidate_cases_are_runnable(self):
@@ -176,7 +219,5 @@ class RealCandidateFixtureTests(unittest.TestCase):
         self.assertEqual({"T01", "T02", "T06", "T17", "T18", "T19", "T20", "T21"}, cases)
         self.assertTrue(all(len(t["stages"]) == 2 for t in plan["trials"] if t["case_id"] == "T21"))
 
-
 if __name__ == "__main__":
     unittest.main()
-

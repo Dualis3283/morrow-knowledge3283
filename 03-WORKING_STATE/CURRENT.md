@@ -10,6 +10,10 @@ The [Core specification](../00-CORE/MORROW_CORE_V1_DRAFT.md) and Bridge remain d
 
 The [Claude pilot](../05-RESEARCH/CLAUDE_PILOT_CHECKPOINT_2026-11-30.md) helped identify problems with the control group. It doesn't establish whether Morrow improves results. The [v0.2 protocol](../05-RESEARCH/CORE_MATCHED_EVALUATION_PROTOCOL_V0_2.md) describes how to test that. The offline checks exercise the tooling. A controlled comparison across models remains open.
 
+## How to check the evaluator
+
+Start with the [offline rehearsal](../05-RESEARCH/CORE_MATCHED_EVALUATION_PROTOCOL_V0_2.md#try-the-process-offline). We found that an unknown session or a repeated identifier with extra whitespace could pass the eligibility check. We also found that a justified exemption could make a finished review appear incomplete. The regression tests cover both issues. Compare only pairs scored on the same applicable checks. Independent scoring and protocol approval remain open.
+
 ## What changed
 
 - [#48](https://github.com/Dualis3283/morrow-knowledge3283/pull/48) retired the old Compleated Loyalty proof request. The design is closed. Physical quality remains unknown.
