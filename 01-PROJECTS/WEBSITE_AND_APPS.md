@@ -1,5 +1,15 @@
 # Website and Apps
 
+## 1 January 2027 · How do I know when to change a build?
+
+I recognised the dark artwork, gold labels and warm text on [Goldfarming’s build guides](https://goldfarming.guide/path-of-exile-2). Both sites use Inter for body text. Their desktop layout uses condensed Oswald headings and a sidebar. [My site](https://david-walsh.pages.dev/) uses Georgia headings and a collapsible menu. The resemblance tells us very little about how either design came about.
+
+What stood out in the [Shaman guide](https://goldfarming.guide/path-of-exile-2/builds/rage-plant-shaman) was knowing when to switch. You can see the same character at two stages, which skills stay and what gear has to be in place before the new defence works.
+
+The September 2026 Deck Evolution Planner asked a related question from the other direction. If my opening hands keep failing, which decision should I revisit? The [Deck Planner](https://david-walsh.pages.dev/projects/deck-planner/) gives me somewhere to check the resources I thought I needed. The [simulator](https://david-walsh.pages.dev/projects/deck-simulator/) gives me somewhere to try a change.
+
+**Proposed test.** Take one decision from [Compleated Loyalty](https://david-walsh.pages.dev/projects/compleated-loyalty/). Can someone follow the story to the test that informed the decision? Can someone starting with a problem find the original assumption, try a change and return to the same part of the story? Try both routes on desktop and mobile before extending the idea into a living skill tree. We haven’t tested these routes or agreed to a redesign.
+
 ## Ascension preview recovery
 
 The 13 October review found that the preview data was missing. The fallback kept the streaming links available. Later on 18 December the website change “Restore Ascension track previews” supplied the missing file.
