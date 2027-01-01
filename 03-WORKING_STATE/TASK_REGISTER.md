@@ -7,6 +7,7 @@ This is the public GitHub checkpoint for 31 December 2026. See [where we left of
 | Work | Next decision | Evidence needed |
 | --- | --- | --- |
 | TASK-003 and TASK-009 · Cross-model evaluation | Review [issue #42](https://github.com/Dualis3283/morrow-knowledge3283/issues/42), the [requirements](../05-RESEARCH/CORE_V1_REQUIREMENTS_REVIEW.md), and the [v0.2 protocol](../05-RESEARCH/CORE_MATCHED_EVALUATION_PROTOCOL_V0_2.md). Agree the scope, licence, scoring, model versions, and authorised routes before a trial. | Rehearse with zero responses first. Confirm separate fresh sessions, matched settings, recorded exclusions, and independently scored outcomes. Keep raw responses private. |
+| Answer length and earlier decisions · proposed | [Check one case per month](../05-RESEARCH/DECISION_RETRIEVAL.md#what-to-test-next) from July through December before expanding the sample. | Separate evidence available at the time from later feedback. Document exclusions and agree on scoring before live trials. Keep the case material private. |
 | Workflow measurement | Locate the earliest eligible uncoded workflow after 2 October. Check eligibility before counting it. | [Audit](../05-RESEARCH/workflow_ledger_audit.py) the log against its [expected count](../05-RESEARCH/ledger_baseline.json). Resolve inconsistent defect fields and measure verification per action and evidence per conclusion before freezing definitions. |
 
 ## Keep working when needed

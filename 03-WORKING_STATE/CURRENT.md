@@ -4,6 +4,8 @@ If we give two assistants the same information, can either of them explain why w
 
 That’s the question we need to test. The [strategic decision](../00-CORE/STRATEGIC_DIRECTION_2026-10-14.md) still sets the priority. Use the [task register](TASK_REGISTER.md) to pick up the work.
 
+The [31 December retrieval check](../05-RESEARCH/DECISION_RETRIEVAL.md) recovered a missing decision when we supplied the relevant project record by hand. We still need to establish whether an assistant can find it independently and preserve it in both a brief answer and a detailed explanation.
+
 ## What earlier work can we reuse?
 
 [Find a previous example by question](../02-KNOWLEDGE/CONTEXT_BRIDGE.md#what-have-we-seen-before). Check what changed before applying the lesson or reopening a task.

@@ -133,6 +133,18 @@ When retrieved context materially affects an answer, make the bridge understanda
 
 Do not force this structure into low-risk conversation when the connection is obvious.
 
+### What changes when the answer is shorter?
+
+If I ask whether we’re finished with [Compleated Loyalty](../01-PROJECTS/COMPLEATED_LOYALTY.md#design-closure--23-december-2026), a useful short answer is “The design is finished. We haven’t checked a physical copy yet.”
+
+If I ask why, explain what we approved and what we still need to see. If the print comes back too dark, compare the affected card with the submitted edition before changing the artwork. If I ask about another deck, take the comparison method with you. Leave the approval with the deck it belongs to.
+
+Check the latest decision for the project and version in question. A familiar name might only be an example. If the distinction changes the action and the available evidence cannot settle it, ask which project the person means.
+
+Give the answer and any condition that could change it. For a recommendation, explain the deciding evidence and the trade-off. For an investigation, trace the alternatives, failures and remaining uncertainty. Check that the shorter answer still leads to the same action with the same degree of confidence.
+
+[How we tested the retrieval step](../05-RESEARCH/DECISION_RETRIEVAL.md)
+
 ## Initial pilot
 
 The [five-case pilot](../05-RESEARCH/CONTEXT_BRIDGE_PILOT_01.md) finished on 2 October 2026. Reuse its findings below. The original test design is preserved here for comparison if a new question warrants another trial.
