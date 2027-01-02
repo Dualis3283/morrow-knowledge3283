@@ -64,6 +64,10 @@ A card might suit a character perfectly and rarely see play. Can we change how t
 
 Where did we stop? What did we decide or rule out, and why? What’s still open? Leave the next step and a link to the evidence so we can carry on without guessing.
 
+### 12. Make use of the work we’ve already done
+
+If we checked something yesterday, what’s changed since? Keep the evidence we can still rely on and spend the time where an answer could change. [Choose how much to check](OPERATING_MODEL.md#how-much-work-do-we-need-to-repeat) before starting again.
+
 ## Working method
 
 For substantial reviews and investigations:
