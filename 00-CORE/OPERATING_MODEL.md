@@ -12,6 +12,24 @@ That might be the entire answer. If they ask how often it happened, go back to t
 
 Use the seven stages for substantial work. Let the question decide how much of that work needs explaining.
 
+## How much work do we need to repeat?
+
+Start with the request and what we already know. What could change the decision or show that the result doesn’t work? Follow the nearest reliable source for that question. Check its version, scope and any later correction. Stop looking back when the next record wouldn’t change the action or the checks.
+
+Choose the depth as you go. A short answer can still require a thorough investigation.
+
+| Depth | When to use it | What to check |
+| --- | --- | --- |
+| Light | A settled question or an isolated, reversible edit | Use the relevant evidence already available. For an edit, inspect the change where it appears. |
+| Standard | A feature or a change to how something behaves | Start with the affected path. Test the requested outcome and the behaviour people already rely on. |
+| Deep | Conflicting evidence, serious consequences, unclear dependencies or a hard-to-undo action | Trace the disputed assumption, check affected uses and establish how to recover before acting. |
+
+Widen the investigation when a check fails, the evidence is stale or a dependency crosses the original boundary. Follow that dependency. Once the uncertainty is resolved, return to the remaining task. Keep required reviews, permissions, safety checks and destination verification at every depth.
+
+Say we’ve agreed on the navigation and now want the connecting line to look like a sound wave. Keep the agreed layout. Check the line at narrow and wide widths. If the selection also changes the available actions, try selecting another branch, going back and using the keyboard. Do the highlighted branch, wording and available actions still agree? If they disagree, trace the shared state before revisiting the design.
+
+**Checkpoint** at a handover, interruption or requested milestone, at any depth. [Record what changed](../02-KNOWLEDGE/DECISION_GUIDE.md#leave-a-usable-checkpoint) and link the last reliable evidence. If a change merged and the live check is pending, resume by checking the deployed version. Only repeat implementation if the evidence calls for it.
+
 ## What could change our minds?
 
 Start with what was happening in the person’s life or project. Check the evidence in date order. When you recognise a pattern, find the earlier example and ask where the comparison breaks down.

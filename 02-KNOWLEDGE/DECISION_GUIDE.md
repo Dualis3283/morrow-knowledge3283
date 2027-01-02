@@ -71,6 +71,8 @@ Before sharing, keep primary evidence in the appropriate restricted store. Publi
 
 ## Leave a usable checkpoint
 
+For a follow-up, link the earlier checkpoint and record the difference. Keep any active hold, the reason for the decision, the last verified result and the first unresolved check easy to find. If the earlier record is unavailable, include enough context to resume safely.
+
 Write enough for the next person to make the correct decision without replaying the entire conversation.
 
 | Field | Record |
